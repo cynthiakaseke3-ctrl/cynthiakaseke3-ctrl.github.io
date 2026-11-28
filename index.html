@@ -27,9 +27,7 @@
     box-sizing: border-box;
 }
 
-html {
-    scroll-behavior: smooth;
-}
+html { scroll-behavior: smooth; }
 
 body {
     font-family: Arial, Helvetica, sans-serif;
@@ -48,8 +46,6 @@ a {
     max-width: 1100px;
     margin: auto;
 }
-
-/* HEADER */
 
 header {
     background: linear-gradient(135deg, #512B80, #6B3FA0);
@@ -116,11 +112,7 @@ header p {
     opacity: 0.9;
 }
 
-/* SECTIONS */
-
-section {
-    padding: 55px 0;
-}
+section { padding: 55px 0; }
 
 .section-title {
     color: var(--purple);
@@ -136,23 +128,17 @@ section {
     margin: -8px auto 30px;
 }
 
-.white-section {
-    background: white;
-}
+.white-section { background: white; }
 
 .section-content {
     max-width: 850px;
     margin: auto;
 }
 
-/* ABOUT */
-
 .about-text {
     font-size: 16px;
     text-align: center;
 }
-
-/* SKILLS */
 
 .skills-list {
     display: flex;
@@ -170,8 +156,6 @@ section {
     font-size: 14px;
     font-weight: 600;
 }
-
-/* TOOLS */
 
 .tools-grid {
     display: grid;
@@ -197,8 +181,6 @@ section {
     color: var(--muted);
     font-size: 15px;
 }
-
-/* WRITING SAMPLES */
 
 .samples {
     display: grid;
@@ -228,9 +210,7 @@ section {
     padding-bottom: 10px;
 }
 
-.sample-card ul {
-    list-style: none;
-}
+.sample-card ul { list-style: none; }
 
 .sample-card li {
     margin-bottom: 13px;
@@ -257,16 +237,79 @@ section {
     margin-bottom: 12px;
 }
 
-/* CONTACT */
+/* FEATURED PROJECTS */
+
+.projects-section { background: white; }
+
+.projects-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 22px;
+}
+
+.project-card {
+    background: var(--lavender-light);
+    padding: 28px;
+    border-radius: 12px;
+    border: 1px solid var(--border);
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    transition: 0.3s ease;
+}
+
+.project-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 22px rgba(70, 40, 100, 0.10);
+}
+
+.project-card h3 {
+    color: var(--purple-dark);
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+.project-type {
+    color: var(--purple);
+    font-weight: bold;
+    font-size: 13px;
+    margin-bottom: 12px;
+}
+
+.project-card p {
+    color: var(--muted);
+    font-size: 15px;
+    margin-bottom: 20px;
+}
+
+.project-button {
+    display: inline-block;
+    background: var(--purple);
+    color: white;
+    padding: 10px 19px;
+    border-radius: 6px;
+    font-weight: bold;
+    font-size: 14px;
+    margin-top: auto;
+}
+
+.project-button:hover {
+    background: var(--purple-dark);
+}
+
+.project-note {
+    margin-top: 25px;
+    text-align: center;
+    color: var(--muted);
+    font-size: 14px;
+}
 
 .contact-section {
     background: var(--lavender-light);
     text-align: center;
 }
 
-.contact-section p {
-    margin-bottom: 12px;
-}
+.contact-section p { margin-bottom: 12px; }
 
 .contact-links {
     display: flex;
@@ -291,8 +334,6 @@ section {
     transform: translateY(-3px);
 }
 
-/* FOOTER */
-
 footer {
     background: #512B80;
     color: white;
@@ -301,55 +342,35 @@ footer {
     font-size: 14px;
 }
 
-/* MOBILE RESPONSIVENESS */
-
 @media (max-width: 800px) {
-    .samples {
-        grid-template-columns: repeat(2, 1fr);
-    }
+    .samples { grid-template-columns: repeat(2, 1fr); }
 }
 
 @media (max-width: 600px) {
-    header {
-        padding: 45px 18px;
-    }
-
-    header h1 {
-        font-size: 30px;
-    }
-
-    header h2 {
-        font-size: 16px;
-    }
+    header { padding: 45px 18px; }
+    header h1 { font-size: 30px; }
+    header h2 { font-size: 16px; }
 
     .profile-image {
         width: 130px;
         height: 130px;
     }
 
-    section {
-        padding: 42px 0;
-    }
+    section { padding: 42px 0; }
 
     .tools-grid,
-    .samples {
+    .samples,
+    .projects-grid {
         grid-template-columns: 1fr;
     }
 
-    .section-title {
-        font-size: 24px;
-    }
-
-    .container {
-        width: 92%;
-    }
+    .section-title { font-size: 24px; }
+    .container { width: 92%; }
 }
 </style>
 </head>
 
 <body>
-
-<!-- HEADER -->
 
 <header>
     <div class="container">
@@ -371,13 +392,12 @@ footer {
 
         <div class="header-buttons">
             <a href="#samples" class="btn btn-white">View My Work</a>
+            <a href="#projects" class="btn btn-outline">Featured Projects</a>
             <a href="#contact" class="btn btn-outline">Contact Me</a>
         </div>
 
     </div>
 </header>
-
-<!-- ABOUT ME -->
 
 <section class="white-section" id="about">
     <div class="container section-content">
@@ -402,12 +422,10 @@ footer {
     </div>
 </section>
 
-<!-- SKILLS -->
-
 <section id="skills">
     <div class="container">
 
-        <h2 class="section-title">My Skills</h2>
+        <h2 class="section-title">Content Writing Expertise</h2>
 
         <p class="section-intro">
             The skills I use to create useful and effective content.
@@ -417,7 +435,7 @@ footer {
             <span class="skill">SEO Content Writing</span>
             <span class="skill">Blog Writing</span>
             <span class="skill">Website Content</span>
-            <span class="skill">Landing Page Writing</span>
+            <span class="skill">Home Page Content Writing Expertise</span>
             <span class="skill">Keyword Research</span>
             <span class="skill">Content Research</span>
             <span class="skill">On-Page SEO</span>
@@ -428,8 +446,6 @@ footer {
 
     </div>
 </section>
-
-<!-- TOOLS -->
 
 <section class="white-section" id="tools">
     <div class="container">
@@ -467,8 +483,6 @@ footer {
     </div>
 </section>
 
-<!-- WRITING SAMPLES -->
-
 <section id="samples">
     <div class="container">
 
@@ -480,8 +494,6 @@ footer {
         </p>
 
         <div class="samples">
-
-            <!-- TRAVEL -->
 
             <div class="sample-card">
                 <span class="sample-label">Travel & Tourism</span>
@@ -511,8 +523,6 @@ footer {
                 </ul>
             </div>
 
-            <!-- SEO AND TECHNOLOGY -->
-
             <div class="sample-card">
                 <span class="sample-label">SEO & Technology</span>
                 <h3>SEO Content</h3>
@@ -533,8 +543,6 @@ footer {
                     </li>
                 </ul>
             </div>
-
-            <!-- HOME SERVICES -->
 
             <div class="sample-card">
                 <span class="sample-label">Home Services & HVAC</span>
@@ -569,7 +577,115 @@ footer {
     </div>
 </section>
 
-<!-- CONTACT -->
+<!-- FEATURED PROJECTS -->
+
+<section class="projects-section" id="projects">
+    <div class="container">
+
+        <h2 class="section-title">Featured Projects</h2>
+
+        <p class="section-intro">
+            Explore selected projects that demonstrate my experience
+            in SEO content writing, website content, social media
+            and digital marketing.
+        </p>
+
+        <div class="projects-grid">
+
+            <div class="project-card">
+                <span class="sample-label">Travel & Tourism</span>
+
+                <h3>Mazvita Travel & Tours</h3>
+
+                <div class="project-type">
+                    SEO Content Writing | Social Media Content | Graphic Design
+                </div>
+
+                <p>
+                    A project featuring SEO-focused travel articles,
+                    keyword research, Google search visibility,
+                    social media captions, image selection and
+                    graphic design.
+                </p>
+
+                <a href="mazvita-project.html" class="project-button">
+                    View Project →
+                </a>
+            </div>
+
+            <div class="project-card">
+                <span class="sample-label">Digital Marketing</span>
+
+                <h3>Virtual Digital</h3>
+
+                <div class="project-type">
+                    SEO Content Writing | Technology | Digital Marketing
+                </div>
+
+                <p>
+                    Selected content covering SEO, digital marketing
+                    and topics relevant to IT and SaaS businesses.
+                    A detailed project case study can be added here.
+                </p>
+
+                <a href="https://www.virtualdigital.online/"
+                   target="_blank" rel="noopener noreferrer"
+                   class="project-button">
+                    Visit Website →
+                </a>
+            </div>
+
+            <div class="project-card">
+                <span class="sample-label">Home Services</span>
+
+                <h3>HVAC & Home Services</h3>
+
+                <div class="project-type">
+                    SEO Blog Writing | Website Content
+                </div>
+
+                <p>
+                    Selected articles covering air conditioning
+                    services, product information and installation
+                    guides for a home services audience.
+                </p>
+
+                <a href="#samples" class="project-button">
+                    View Writing Samples →
+                </a>
+            </div>
+
+            <div class="project-card">
+                <span class="sample-label">Professional Branding</span>
+
+                <h3>LinkedIn Profile Projects</h3>
+
+                <div class="project-type">
+                    LinkedIn Optimisation | Professional Content
+                </div>
+
+                <p>
+                    Examples of LinkedIn profile development for
+                    individuals and businesses, including profile
+                    content, headlines and professional positioning.
+                </p>
+
+                <a href="https://www.linkedin.com/in/cynthia-kaseke-b749b9166/"
+                   target="_blank" rel="noopener noreferrer"
+                   class="project-button">
+                    View LinkedIn Profile →
+                </a>
+            </div>
+
+        </div>
+
+        <p class="project-note">
+            More detailed project case studies will be added as
+            the portfolio develops.
+        </p>
+
+    </div>
+</section>
 
 <section class="contact-section" id="contact">
     <div class="container">
@@ -608,8 +724,6 @@ footer {
 
     </div>
 </section>
-
-<!-- FOOTER -->
 
 <footer>
     <p>&copy; 2026 Cynthia Kaseke. All rights reserved.</p>
