@@ -4,17 +4,15 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-<meta name="description" content="Cynthia Kaseke is a content writer with over 4 years of experience creating SEO content, blog posts, website content and digital marketing content.">
-
-<title>Content Writing Portfolio | Cynthia Kaseke</title>
+<meta name="description" content="Virtual Digital Marketing portfolio case study by Cynthia Kaseke, featuring SEO blog writing, LinkedIn content management, copywriting and Canva graphic design.">
+<title>Virtual Digital Marketing | Cynthia Kaseke Portfolio</title>
 
 <style>
 :root {
     --purple: #6B3FA0;
-    --purple-dark: #512B80;
+    --dark-purple: #512B80;
     --lavender: #D8C5F0;
-    --lavender-light: #F4EFFA;
+    --light-lavender: #F4EFFA;
     --white: #FFFFFF;
     --text: #30303A;
     --muted: #666273;
@@ -31,14 +29,9 @@ html { scroll-behavior: smooth; }
 
 body {
     font-family: Arial, Helvetica, sans-serif;
-    background: var(--lavender-light);
+    background: var(--white);
     color: var(--text);
     line-height: 1.7;
-}
-
-a {
-    text-decoration: none;
-    color: inherit;
 }
 
 .container {
@@ -48,324 +41,271 @@ a {
 }
 
 header {
-    background: linear-gradient(135deg, #512B80, #6B3FA0);
-    color: var(--white);
-    padding: 65px 20px;
-    text-align: center;
+    background: var(--light-lavender);
+    padding: 20px 0;
 }
 
-.profile-image {
-    width: 155px;
-    height: 155px;
-    border-radius: 50%;
-    object-fit: cover;
-    border: 5px solid white;
-    margin-bottom: 18px;
-    box-shadow: 0 5px 20px rgba(0,0,0,0.2);
-}
-
-header h1 {
-    font-size: 38px;
-    margin-bottom: 5px;
-}
-
-header h2 {
-    font-size: 19px;
-    font-weight: 400;
-    color: #E8DDF8;
-    margin-bottom: 15px;
-}
-
-header p {
-    max-width: 650px;
-    margin: 0 auto 25px;
-    color: #F5EFFC;
-}
-
-.header-buttons {
+nav {
     display: flex;
-    justify-content: center;
+    justify-content: space-between;
+    align-items: center;
     flex-wrap: wrap;
     gap: 12px;
 }
 
+.logo {
+    font-size: 21px;
+    font-weight: bold;
+    color: var(--dark-purple);
+    text-decoration: none;
+}
+
+nav a {
+    color: var(--dark-purple);
+    text-decoration: none;
+    font-weight: 600;
+    margin-left: 15px;
+}
+
+nav a:hover { color: var(--purple); }
+
+.hero {
+    background: linear-gradient(135deg, #F4EFFA, #E8DDF3);
+    text-align: center;
+    padding: 80px 0;
+}
+
+.tag {
+    display: inline-block;
+    background: white;
+    color: var(--purple);
+    padding: 7px 16px;
+    border-radius: 25px;
+    font-size: 13px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-size: 40px;
+    color: var(--dark-purple);
+    line-height: 1.25;
+    margin-bottom: 14px;
+}
+
+.hero h2 {
+    color: var(--purple);
+    font-size: 19px;
+    margin-bottom: 18px;
+}
+
+.hero p {
+    max-width: 760px;
+    margin: auto;
+    color: var(--muted);
+    font-size: 17px;
+}
+
+.buttons { margin-top: 25px; }
+
 .btn {
     display: inline-block;
-    padding: 12px 24px;
+    padding: 12px 22px;
     border-radius: 7px;
     font-weight: bold;
-    transition: 0.3s ease;
+    text-decoration: none;
+    margin: 5px;
 }
 
-.btn-white {
-    background: white;
-    color: var(--purple-dark);
-}
-
-.btn-outline {
-    border: 2px solid white;
+.btn-primary {
+    background: var(--purple);
     color: white;
 }
 
-.btn:hover {
-    transform: translateY(-3px);
-    opacity: 0.9;
-}
+.btn-primary:hover { background: var(--dark-purple); }
 
-section { padding: 55px 0; }
-
-.section-title {
+.btn-outline {
+    border: 2px solid var(--purple);
     color: var(--purple);
-    font-size: 27px;
-    margin-bottom: 20px;
-    text-align: center;
 }
 
-.section-intro {
+.btn-outline:hover {
+    background: var(--purple);
+    color: white;
+}
+
+section { padding: 65px 0; }
+
+.soft { background: var(--light-lavender); }
+
+.heading {
     text-align: center;
+    margin-bottom: 35px;
+}
+
+.heading h2 {
+    color: var(--dark-purple);
+    font-size: 29px;
+    margin-bottom: 10px;
+}
+
+.heading p {
+    max-width: 760px;
     color: var(--muted);
-    max-width: 700px;
-    margin: -8px auto 30px;
-}
-
-.white-section { background: white; }
-
-.section-content {
-    max-width: 850px;
     margin: auto;
 }
 
-.about-text {
-    font-size: 16px;
-    text-align: center;
+.grid-two {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 22px;
 }
 
-.skills-list {
+.card {
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 27px;
+}
+
+.card h3 {
+    color: var(--dark-purple);
+    margin-bottom: 12px;
+}
+
+.card p, .card li { color: var(--muted); }
+
+.card ul {
+    padding-left: 20px;
+}
+
+.card li { margin-bottom: 7px; }
+
+.category {
+    color: var(--purple);
+    font-size: 13px;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+.link {
+    display: inline-block;
+    margin-top: 14px;
+    color: var(--purple);
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.link:hover {
+    color: var(--dark-purple);
+    text-decoration: underline;
+}
+
+.post-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 22px;
+}
+
+.post-card {
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 25px;
     display: flex;
-    flex-wrap: wrap;
+    flex-direction: column;
+}
+
+.post-card h3 {
+    color: var(--dark-purple);
+    margin-bottom: 10px;
+    font-size: 20px;
+}
+
+.post-card p {
+    color: var(--muted);
+    margin-bottom: 12px;
+}
+
+.post-card ul {
+    color: var(--muted);
+    padding-left: 20px;
+    margin-bottom: 15px;
+}
+
+.post-card li { margin-bottom: 5px; }
+
+.post-card .link { margin-top: auto; }
+
+.callout {
+    margin-top: 25px;
+    padding: 22px;
+    border-left: 4px solid var(--purple);
+    border-radius: 8px;
+    background: var(--light-lavender);
+    color: var(--muted);
+}
+
+.skills {
+    display: flex;
     justify-content: center;
+    flex-wrap: wrap;
     gap: 12px;
 }
 
 .skill {
-    background: var(--lavender-light);
-    color: var(--purple-dark);
+    background: white;
     border: 1px solid var(--border);
-    padding: 10px 18px;
+    color: var(--dark-purple);
+    padding: 10px 17px;
     border-radius: 25px;
     font-size: 14px;
     font-weight: 600;
 }
 
-.tools-grid {
-    display: grid;
-    grid-template-columns: repeat(2, 1fr);
-    gap: 20px;
-}
-
-.tool-card {
-    background: white;
-    padding: 25px;
-    border-radius: 12px;
-    border: 1px solid var(--border);
-    box-shadow: 0 4px 15px rgba(70, 40, 100, 0.05);
-}
-
-.tool-card h3 {
-    color: var(--purple);
-    margin-bottom: 10px;
-    font-size: 18px;
-}
-
-.tool-card p {
-    color: var(--muted);
-    font-size: 15px;
-}
-
-.samples {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 22px;
-}
-
-.sample-card {
-    background: white;
-    padding: 23px;
-    border-radius: 12px;
-    border: 1px solid var(--border);
-    box-shadow: 0 4px 15px rgba(70, 40, 100, 0.05);
-    transition: 0.3s ease;
-}
-
-.sample-card:hover {
-    transform: translateY(-5px);
-    box-shadow: 0 8px 22px rgba(70, 40, 100, 0.12);
-}
-
-.sample-card h3 {
-    color: var(--purple);
-    font-size: 18px;
-    margin-bottom: 15px;
-    border-bottom: 2px solid var(--lavender);
-    padding-bottom: 10px;
-}
-
-.sample-card ul { list-style: none; }
-
-.sample-card li {
-    margin-bottom: 13px;
-    font-size: 14px;
-}
-
-.sample-card a {
-    color: var(--text);
-    font-weight: 600;
-}
-
-.sample-card a:hover {
-    color: var(--purple);
-    text-decoration: underline;
-}
-
-.sample-label {
-    display: inline-block;
-    background: var(--lavender-light);
-    color: var(--purple-dark);
-    padding: 4px 9px;
-    border-radius: 15px;
-    font-size: 11px;
-    margin-bottom: 12px;
-}
-
-/* FEATURED PROJECTS */
-
-.projects-section { background: white; }
-
-.projects-grid {
-    display: grid;
-    grid-template-columns: repeat(2, 1fr);
-    gap: 22px;
-}
-
-.project-card {
-    background: var(--lavender-light);
-    padding: 28px;
-    border-radius: 12px;
-    border: 1px solid var(--border);
-    display: flex;
-    flex-direction: column;
-    align-items: flex-start;
-    transition: 0.3s ease;
-}
-
-.project-card:hover {
-    transform: translateY(-5px);
-    box-shadow: 0 8px 22px rgba(70, 40, 100, 0.10);
-}
-
-.project-card h3 {
-    color: var(--purple-dark);
-    font-size: 20px;
-    margin-bottom: 10px;
-}
-
-.project-type {
-    color: var(--purple);
-    font-weight: bold;
-    font-size: 13px;
-    margin-bottom: 12px;
-}
-
-.project-card p {
-    color: var(--muted);
-    font-size: 15px;
-    margin-bottom: 20px;
-}
-
-.project-button {
-    display: inline-block;
-    background: var(--purple);
+.contact {
+    background: var(--dark-purple);
     color: white;
-    padding: 10px 19px;
-    border-radius: 6px;
-    font-weight: bold;
-    font-size: 14px;
-    margin-top: auto;
-}
-
-.project-button:hover {
-    background: var(--purple-dark);
-}
-
-.project-note {
-    margin-top: 25px;
-    text-align: center;
-    color: var(--muted);
-    font-size: 14px;
-}
-
-.contact-section {
-    background: var(--lavender-light);
     text-align: center;
 }
 
-.contact-section p { margin-bottom: 12px; }
-
-.contact-links {
-    display: flex;
-    justify-content: center;
-    flex-wrap: wrap;
-    gap: 15px;
-    margin-top: 25px;
+.contact h2 {
+    font-size: 29px;
+    margin-bottom: 12px;
 }
 
-.contact-button {
-    display: inline-block;
-    background: var(--purple);
-    color: white;
-    padding: 12px 23px;
-    border-radius: 7px;
-    font-weight: bold;
-    transition: 0.3s;
-}
+.contact p { margin-bottom: 20px; }
 
-.contact-button:hover {
-    background: var(--purple-dark);
-    transform: translateY(-3px);
+.contact .btn {
+    background: white;
+    color: var(--dark-purple);
 }
 
 footer {
-    background: #512B80;
+    background: #35204F;
     color: white;
     text-align: center;
-    padding: 22px;
+    padding: 20px;
     font-size: 14px;
 }
 
-@media (max-width: 800px) {
-    .samples { grid-template-columns: repeat(2, 1fr); }
+footer a {
+    color: var(--lavender);
+    text-decoration: none;
 }
 
-@media (max-width: 600px) {
-    header { padding: 45px 18px; }
-    header h1 { font-size: 30px; }
-    header h2 { font-size: 16px; }
+@media(max-width: 700px) {
+    .hero h1 { font-size: 30px; }
 
-    .profile-image {
-        width: 130px;
-        height: 130px;
-    }
-
-    section { padding: 42px 0; }
-
-    .tools-grid,
-    .samples,
-    .projects-grid {
+    .grid-two, .post-grid {
         grid-template-columns: 1fr;
     }
 
-    .section-title { font-size: 24px; }
-    .container { width: 92%; }
+    nav { justify-content: center; }
+
+    nav a { margin: 5px 8px; }
+
+    section { padding: 48px 0; }
 }
 </style>
 </head>
@@ -374,359 +314,378 @@ footer {
 
 <header>
     <div class="container">
-
-        <img src="cynthia.jpg"
-             alt="Cynthia Kaseke"
-             class="profile-image">
-
-        <h1>Cynthia Kaseke</h1>
-
-        <h2>Content Writer | SEO Content Specialist</h2>
-
-        <p>
-            Hi, I'm Cynthia Kaseke, a content writer with over 4 years
-            of experience creating engaging, informative and SEO-friendly
-            content. I write blog posts, website content, landing pages
-            and social media content across different industries.
-        </p>
-
-        <div class="header-buttons">
-            <a href="#samples" class="btn btn-white">View My Work</a>
-            <a href="#projects" class="btn btn-outline">Featured Projects</a>
-            <a href="#contact" class="btn btn-outline">Contact Me</a>
-        </div>
-
+        <nav>
+            <a href="index.html" class="logo">Cynthia Kaseke</a>
+            <div>
+                <a href="index.html">Home</a>
+                <a href="#overview">Overview</a>
+                <a href="#work">My Work</a>
+                <a href="#contact">Contact</a>
+            </div>
+        </nav>
     </div>
 </header>
 
-<section class="white-section" id="about">
-    <div class="container section-content">
+<main>
 
-        <h2 class="section-title">About Me</h2>
+<section class="hero">
+    <div class="container">
+        <span class="tag">FEATURED PROJECT</span>
+        <h1>Virtual Digital Marketing</h1>
+        <h2>SEO Content Writing | LinkedIn Management | Canva Graphic Design</h2>
 
-        <p class="about-text">
-            I am a content writer with over four years of experience
-            creating content that informs readers, supports business
-            goals and improves online visibility. My experience includes
-            writing blog articles, website pages, landing pages,
-            product-related content and social media posts.
-
-            <br><br>
-
-            I have worked across technology, travel, business, gambling
-            and home services. I enjoy researching different topics,
-            understanding audiences and turning ideas into clear,
-            useful content.
+        <p>
+            A Look At My Work Creating SEO-Focused Website Content,
+            Managing LinkedIn Content, Writing Social Media Captions
+            And Designing Graphics For Virtual Digital Marketing.
         </p>
 
+        <div class="buttons">
+            <a href="#work" class="btn btn-primary">Explore My Work</a>
+            <a href="index.html" class="btn btn-outline">Back To Portfolio</a>
+        </div>
     </div>
 </section>
 
-<section id="skills">
+<section id="overview">
     <div class="container">
+        <div class="heading">
+            <h2>Project Overview</h2>
+            <p>
+                Supporting The Company's Online Presence Through
+                Informative Website Content And Consistent LinkedIn
+                Communication.
+            </p>
+        </div>
 
-        <h2 class="section-title">Content Writing Expertise</h2>
+        <div class="grid-two">
+            <div class="card">
+                <h3>About Virtual Digital Marketing</h3>
+                <p>
+                    Virtual Digital Marketing Provides Digital Marketing
+                    Services, Including SEO, Google Ads And Content
+                    Strategies. The Company Focuses On Helping IT And SaaS
+                    Businesses Improve Their Online Visibility And Reach
+                    Potential Customers.
+                </p>
+                <a class="link" href="https://www.virtualdigital.online/"
+                   target="_blank" rel="noopener noreferrer">
+                    Visit Company Website →
+                </a>
+            </div>
 
-        <p class="section-intro">
-            The skills I use to create useful and effective content.
-        </p>
+            <div class="card">
+                <h3>Project Focus</h3>
+                <ul>
+                    <li>SEO Blog Writing And Website Content.</li>
+                    <li>LinkedIn Content Management.</li>
+                    <li>Social Media Caption Writing.</li>
+                    <li>Canva Graphic Design.</li>
+                    <li>Educational And Promotional Content.</li>
+                    <li>Content Editing And Publishing.</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</section>
 
-        <div class="skills-list">
+<section class="soft">
+    <div class="container">
+        <div class="heading">
+            <h2>Content Needs And My Approach</h2>
+            <p>
+                Creating Content That Explains Digital Marketing Topics,
+                Communicates Services And Gives Potential Customers
+                Useful Information.
+            </p>
+        </div>
+
+        <div class="grid-two">
+            <div class="card">
+                <h3>The Content Needs</h3>
+                <p>
+                    The Company Needed Informative Website Articles
+                    To Explain Its Services And LinkedIn Content To
+                    Share Industry Knowledge, Build Awareness And
+                    Encourage Potential Customers To Make Enquiries.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>My Approach</h3>
+                <p>
+                    I Researched And Wrote SEO-Focused Blog Content
+                    And Developed LinkedIn Posts Around Relevant
+                    Digital Marketing Topics. I Also Wrote Captions
+                    And Designed Graphics Using Canva To Present
+                    The Content In A Clear And Professional Format.
+                </p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section>
+    <div class="container">
+        <div class="heading">
+            <h2>My Role And Responsibilities</h2>
+            <p>
+                My Work Covered Both Website Content And The Company's
+                LinkedIn Content.
+            </p>
+        </div>
+
+        <div class="grid-two">
+            <div class="card">
+                <h3>SEO Content Writing</h3>
+                <ul>
+                    <li>Researching And Writing Blog Articles.</li>
+                    <li>Creating Informative, Reader-Focused Content.</li>
+                    <li>Using Relevant Keywords And Search Topics.</li>
+                    <li>Structuring Articles With Clear Headings.</li>
+                    <li>Adding Relevant Internal Links.</li>
+                    <li>Editing And Publishing Website Content.</li>
+                </ul>
+            </div>
+
+            <div class="card">
+                <h3>LinkedIn Content Management</h3>
+                <ul>
+                    <li>Managing The Company's LinkedIn Content.</li>
+                    <li>Planning And Writing LinkedIn Posts.</li>
+                    <li>Writing Captions And Promotional Messages.</li>
+                    <li>Designing Graphics Using Canva.</li>
+                    <li>Creating Educational And Thought-Leadership Posts.</li>
+                    <li>Publishing Content To Promote Services And Encourage Enquiries.</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="soft" id="work">
+    <div class="container">
+        <div class="heading">
+            <h2>SEO Blog Writing</h2>
+            <p>
+                An Educational Article Created To Explain Search Engine
+                Optimization And Its Importance To Businesses.
+            </p>
+        </div>
+
+        <div class="card">
+            <p class="category">PUBLISHED BLOG ARTICLE | 14 FEBRUARY 2025</p>
+            <h3>Search Engine Optimization (SEO) Explained</h3>
+
+            <p>
+                The Company Needed An Informative Article That Explained
+                What SEO Is, How It Works And Why It Matters To Businesses.
+                The Article Also Introduces Important Areas Of SEO And
+                Helps Readers Understand The Services The Company Offers.
+            </p>
+
+            <h3 style="margin-top:20px;">My Contribution</h3>
+            <ul>
+                <li>Researched And Wrote The Article.</li>
+                <li>Explained SEO And Its Benefits In Clear Language.</li>
+                <li>Covered On-Page, Off-Page And Technical SEO.</li>
+                <li>Structured The Article With Relevant Headings.</li>
+                <li>Included Relevant Internal Links.</li>
+                <li>Edited And Published The Article On The Website.</li>
+            </ul>
+
+            <a class="link"
+               href="https://www.virtualdigital.online/blog/search-engine-optimization-seo-explained/"
+               target="_blank" rel="noopener noreferrer">
+                Read The Published Article →
+            </a>
+        </div>
+    </div>
+</section>
+
+<section>
+    <div class="container">
+        <div class="heading">
+            <h2>LinkedIn Content And Graphic Design</h2>
+            <p>
+                Four Examples Of Educational And Promotional Content
+                Created For Virtual Digital Marketing's LinkedIn Audience.
+            </p>
+        </div>
+
+        <div class="post-grid">
+
+            <div class="post-card">
+                <span class="category">LINKEDIN SAMPLE 01</span>
+                <h3>Technical SEO And Bot Governance</h3>
+                <p>
+                    A Thought-Leadership Post Exploring How Technical
+                    SEO Is Changing, With A Focus On AI Crawlers,
+                    Robots.txt, Crawl Management And Server-Side Rendering.
+                </p>
+                <ul>
+                    <li>Technical SEO Content.</li>
+                    <li>AI Crawler And Bot Governance Topics.</li>
+                    <li>Technical SEO Audit Promotion.</li>
+                </ul>
+                <a class="link"
+                   href="https://www.linkedin.com/feed/update/urn:li:activity:7456960935379914752"
+                   target="_blank" rel="noopener noreferrer">
+                    View Original LinkedIn Post →
+                </a>
+            </div>
+
+            <div class="post-card">
+                <span class="category">LINKEDIN SAMPLE 02</span>
+                <h3>Local SEO And Business Visibility</h3>
+                <p>
+                    An Educational Post Explaining How Local SEO Helps
+                    Businesses Appear In Google Search And Google Maps,
+                    Connect With Nearby Customers And Improve Local Visibility.
+                </p>
+                <ul>
+                    <li>Local SEO Education.</li>
+                    <li>Business Visibility Messaging.</li>
+                    <li>Service Awareness And Engagement.</li>
+                </ul>
+                <a class="link"
+                   href="https://www.linkedin.com/feed/update/urn:li:activity:7437123872006713344"
+                   target="_blank" rel="noopener noreferrer">
+                    View Original LinkedIn Post →
+                </a>
+            </div>
+
+            <div class="post-card">
+                <span class="category">LINKEDIN SAMPLE 03</span>
+                <h3>SEO Audit Promotion For Canadian IT Businesses</h3>
+                <p>
+                    A Promotional Post Targeting Small And Medium-Sized
+                    IT Businesses In Canada, Encouraging Them To Find
+                    Out What May Be Holding Their Websites Back.
+                </p>
+                <ul>
+                    <li>Promotional Copywriting.</li>
+                    <li>Audience-Focused Messaging.</li>
+                    <li>SEO Audit Lead Generation Content.</li>
+                </ul>
+                <a class="link"
+                   href="https://www.linkedin.com/feed/update/urn:li:activity:7429509974596296704"
+                   target="_blank" rel="noopener noreferrer">
+                    View Original LinkedIn Post →
+                </a>
+            </div>
+
+            <div class="post-card">
+                <span class="category">LINKEDIN SAMPLE 04</span>
+                <h3>Generative Engine Optimization (GEO)</h3>
+                <p>
+                    An Educational And Promotional Post Introducing
+                    GEO And Explaining Why Businesses Should Consider
+                    Their Visibility Across AI-Powered Search Platforms
+                    Such As ChatGPT, Perplexity And Claude.
+                </p>
+                <ul>
+                    <li>GEO And AI Search Content.</li>
+                    <li>Emerging Digital Marketing Topics.</li>
+                    <li>Service Awareness And Promotion.</li>
+                </ul>
+                <a class="link"
+                   href="https://www.linkedin.com/feed/update/urn:li:activity:7502640545559633920"
+                   target="_blank" rel="noopener noreferrer">
+                    View Original LinkedIn Post →
+                </a>
+            </div>
+
+        </div>
+
+        <div class="callout">
+            <strong>My Contribution Across These Posts:</strong>
+            I Developed The Post Content, Wrote The Captions, Selected
+            Suitable Visuals And Designed Social Media Graphics Using
+            Canva. My Work Focused On Presenting Digital Marketing
+            Topics In A Clear And Professional Way.
+        </div>
+    </div>
+</section>
+
+<section class="soft">
+    <div class="container">
+        <div class="heading">
+            <h2>Content Themes</h2>
+            <p>
+                The Posts Covered Different Topics To Educate The Audience
+                And Communicate The Company's Services.
+            </p>
+        </div>
+
+        <div class="grid-two">
+            <div class="card">
+                <h3>Educational Content</h3>
+                <p>
+                    Posts Explaining SEO Concepts, Local Search,
+                    Technical SEO And Changes In AI-Powered Search.
+                    These Topics Help Readers Understand Digital
+                    Marketing And Its Relevance To Their Businesses.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>Promotional Content</h3>
+                <p>
+                    Posts Communicating The Company's Services,
+                    Including SEO Audits And Technical SEO Support.
+                    These Messages Were Written To Reach Relevant
+                    Businesses And Encourage Enquiries.
+                </p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section>
+    <div class="container">
+        <div class="heading">
+            <h2>Skills Demonstrated</h2>
+            <p>
+                Skills Applied Across The Website And LinkedIn Content.
+            </p>
+        </div>
+
+        <div class="skills">
             <span class="skill">SEO Content Writing</span>
             <span class="skill">Blog Writing</span>
-            <span class="skill">Website Content</span>
-            <span class="skill">Home Page Content Writing Expertise</span>
+            <span class="skill">LinkedIn Management</span>
+            <span class="skill">Social Media Copywriting</span>
+            <span class="skill">Canva Graphic Design</span>
+            <span class="skill">Content Planning</span>
             <span class="skill">Keyword Research</span>
-            <span class="skill">Content Research</span>
             <span class="skill">On-Page SEO</span>
+            <span class="skill">GEO Content Writing</span>
             <span class="skill">Content Editing</span>
-            <span class="skill">Social Media Content</span>
-            <span class="skill">Content Optimisation</span>
         </div>
-
     </div>
 </section>
 
-<section class="white-section" id="tools">
+<section class="contact" id="contact">
     <div class="container">
-
-        <h2 class="section-title">Tools & Platforms</h2>
-
-        <p class="section-intro">
-            Tools I use for content research, writing, SEO and productivity.
-        </p>
-
-        <div class="tools-grid">
-
-            <div class="tool-card">
-                <h3>SEO & Content Research</h3>
-                <p>SEMrush, Google Search Console and Frase</p>
-            </div>
-
-            <div class="tool-card">
-                <h3>Content Management</h3>
-                <p>WordPress</p>
-            </div>
-
-            <div class="tool-card">
-                <h3>AI Writing & Research Tools</h3>
-                <p>Claude, ChatGPT and Perplexity</p>
-            </div>
-
-            <div class="tool-card">
-                <h3>Productivity</h3>
-                <p>Google Docs, Google Sheets, Google Drive and Google Workspace</p>
-            </div>
-
-        </div>
-
-    </div>
-</section>
-
-<section id="samples">
-    <div class="container">
-
-        <h2 class="section-title">My Writing Samples</h2>
-
-        <p class="section-intro">
-            Explore selected articles and website content across
-            different industries.
-        </p>
-
-        <div class="samples">
-
-            <div class="sample-card">
-                <span class="sample-label">Travel & Tourism</span>
-                <h3>Travel Writing</h3>
-
-                <ul>
-                    <li>
-                        <a href="https://www.mazvitatravelandtours.co.zw/sunset-cruise-kariba-prices/"
-                           target="_blank" rel="noopener noreferrer">
-                           Sunset Cruise Kariba Prices
-                        </a>
-                    </li>
-
-                    <li>
-                        <a href="https://www.mazvitatravelandtours.co.zw/kariba-boat-hire/"
-                           target="_blank" rel="noopener noreferrer">
-                           Kariba Boat Hire
-                        </a>
-                    </li>
-
-                    <li>
-                        <a href="https://www.mazvitatravelandtours.co.zw/kariba-safari-and-boat-cruise/"
-                           target="_blank" rel="noopener noreferrer">
-                           Kariba Safari and Boat Cruise
-                        </a>
-                    </li>
-                </ul>
-            </div>
-
-            <div class="sample-card">
-                <span class="sample-label">SEO & Technology</span>
-                <h3>SEO Content</h3>
-
-                <ul>
-                    <li>
-                        <a href="https://www.virtualdigital.online/blog/search-engine-optimization-seo-explained/"
-                           target="_blank" rel="noopener noreferrer">
-                           Search Engine Optimization Explained
-                        </a>
-                    </li>
-
-                    <li>
-                        <a href="https://phoenixnova.ai/blog/guest-blogging/"
-                           target="_blank" rel="noopener noreferrer">
-                           Guest Blogging
-                        </a>
-                    </li>
-                </ul>
-            </div>
-
-            <div class="sample-card">
-                <span class="sample-label">Home Services & HVAC</span>
-                <h3>Home Services Content</h3>
-
-                <ul>
-                    <li>
-                        <a href="https://acecooling.co.za/ac-servicing-in-south-africa/"
-                           target="_blank" rel="noopener noreferrer">
-                           AC Servicing in South Africa
-                        </a>
-                    </li>
-
-                    <li>
-                        <a href="https://acecooling.co.za/best-air-con-brands-in-south-africa/"
-                           target="_blank" rel="noopener noreferrer">
-                           Best Air Con Brands in South Africa
-                        </a>
-                    </li>
-
-                    <li>
-                        <a href="https://acecooling.co.za/step-by-step-guide-to-ac-installation/"
-                           target="_blank" rel="noopener noreferrer">
-                           Step-by-Step Guide to AC Installation
-                        </a>
-                    </li>
-                </ul>
-            </div>
-
-        </div>
-
-    </div>
-</section>
-
-<!-- FEATURED PROJECTS -->
-
-<section class="projects-section" id="projects">
-    <div class="container">
-
-        <h2 class="section-title">Featured Projects</h2>
-
-        <p class="section-intro">
-            Explore selected projects that demonstrate my experience
-            in SEO content writing, website content, social media
-            and digital marketing.
-        </p>
-
-        <div class="projects-grid">
-
-            <div class="project-card">
-                <span class="sample-label">Travel & Tourism</span>
-
-                <h3>Mazvita Travel & Tours</h3>
-
-                <div class="project-type">
-                    SEO Content Writing | Social Media Content | Graphic Design
-                </div>
-
-                <p>
-                    A project featuring SEO-focused travel articles,
-                    keyword research, Google search visibility,
-                    social media captions, image selection and
-                    graphic design.
-                </p>
-
-                <a href="mazvita-project.html" class="project-button">
-                    View Project →
-                </a>
-            </div>
-
-            <div class="project-card">
-                <span class="sample-label">Digital Marketing</span>
-
-                <h3>Virtual Digital</h3>
-
-                <div class="project-type">
-                    SEO Content Writing | Technology | Digital Marketing
-                </div>
-
-                <p>
-                    Selected content covering SEO, digital marketing
-                    and topics relevant to IT and SaaS businesses.
-                    A detailed project case study can be added here.
-                </p>
-
-                <a href="https://www.virtualdigital.online/"
-                   target="_blank" rel="noopener noreferrer"
-                   class="project-button">
-                    Visit Website →
-                </a>
-            </div>
-
-            <div class="project-card">
-                <span class="sample-label">Home Services</span>
-
-                <h3>HVAC & Home Services</h3>
-
-                <div class="project-type">
-                    SEO Blog Writing | Website Content
-                </div>
-
-                <p>
-                    Selected articles covering air conditioning
-                    services, product information and installation
-                    guides for a home services audience.
-                </p>
-
-                <a href="#samples" class="project-button">
-                    View Writing Samples →
-                </a>
-            </div>
-
-            <div class="project-card">
-                <span class="sample-label">Professional Branding</span>
-
-                <h3>LinkedIn Profile Projects</h3>
-
-                <div class="project-type">
-                    LinkedIn Optimisation | Professional Content
-                </div>
-
-                <p>
-                    Examples of LinkedIn profile development for
-                    individuals and businesses, including profile
-                    content, headlines and professional positioning.
-                </p>
-
-                <a href="https://www.linkedin.com/in/cynthia-kaseke-b749b9166/"
-                   target="_blank" rel="noopener noreferrer"
-                   class="project-button">
-                    View LinkedIn Profile →
-                </a>
-            </div>
-
-        </div>
-
-        <p class="project-note">
-            More detailed project case studies will be added as
-            the portfolio develops.
-        </p>
-
-    </div>
-</section>
-
-<section class="contact-section" id="contact">
-    <div class="container">
-
-        <h2 class="section-title">Let's Work Together</h2>
-
+        <h2>Let's Work Together</h2>
         <p>
-            Looking for a content writer for your next project?
+            Need Help With SEO Content, Website Writing Or LinkedIn
+            Content For Your Business? I'd Love To Hear From You.
         </p>
-
-        <p>
-            I'd love to hear from you. Get in touch to discuss
-            how I can support your content needs.
-        </p>
-
-        <div class="contact-links">
-
-            <a href="mailto:seocontentwriting59@gmail.com"
-               class="contact-button">
-               Email Me
-            </a>
-
-            <a href="https://www.linkedin.com/in/cynthia-kaseke-b749b9166/"
-               target="_blank" rel="noopener noreferrer"
-               class="contact-button">
-               LinkedIn Profile
-            </a>
-
-            <a href="cynthia-cv.pdf"
-               target="_blank"
-               class="contact-button">
-               Download My CV
-            </a>
-
-        </div>
-
+        <a href="mailto:seocontentwriting59@gmail.com" class="btn">
+            Contact Me
+        </a>
     </div>
 </section>
+
+</main>
 
 <footer>
-    <p>&copy; 2026 Cynthia Kaseke. All rights reserved.</p>
+    <p>© 2026 Cynthia Kaseke | Content Writer | SEO Content Specialist</p>
+    <p style="margin-top:8px;">
+        <a href="index.html">Back To Main Portfolio</a>
+    </p>
 </footer>
 
 </body>
