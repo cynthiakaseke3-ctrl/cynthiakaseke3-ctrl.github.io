@@ -4,10 +4,23 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Cynthia Kaseke is a content writer with 4+ years of experience in SEO content, blogs, website content and digital marketing.">
+
+<meta name="description" content="Cynthia Kaseke is a content writer with over 4 years of experience creating SEO content, blog posts, website content and digital marketing content.">
+
 <title>Content Writing Portfolio | Cynthia Kaseke</title>
 
 <style>
+:root {
+    --purple: #6B3FA0;
+    --purple-dark: #512B80;
+    --lavender: #D8C5F0;
+    --lavender-light: #F4EFFA;
+    --white: #FFFFFF;
+    --text: #30303A;
+    --muted: #666273;
+    --border: #E8DDF3;
+}
+
 * {
     margin: 0;
     padding: 0;
@@ -19,10 +32,15 @@ html {
 }
 
 body {
-    font-family: Arial, sans-serif;
-    background: #F7F8F3;
-    color: #303D34;
+    font-family: Arial, Helvetica, sans-serif;
+    background: var(--lavender-light);
+    color: var(--text);
     line-height: 1.7;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
 }
 
 .container {
@@ -32,307 +50,298 @@ body {
 }
 
 /* HEADER */
+
 header {
-    background: linear-gradient(135deg, #365D47, #78977D);
-    color: white;
-    padding: 75px 5%;
+    background: linear-gradient(135deg, #512B80, #6B3FA0);
+    color: var(--white);
+    padding: 65px 20px;
+    text-align: center;
 }
 
-.header-content {
-    max-width: 1050px;
-    margin: auto;
-    display: flex;
-    align-items: center;
-    gap: 45px;
-}
-
-.profile-photo {
-    width: 175px;
-    height: 175px;
+.profile-image {
+    width: 155px;
+    height: 155px;
     border-radius: 50%;
     object-fit: cover;
-    border: 5px solid #E5EEE3;
-    background: #E5EEE3;
-    flex-shrink: 0;
+    border: 5px solid white;
+    margin-bottom: 18px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.2);
 }
 
 header h1 {
-    font-size: 42px;
-    margin-bottom: 8px;
+    font-size: 38px;
+    margin-bottom: 5px;
 }
 
 header h2 {
-    color: #E2EBDD;
-    font-size: 21px;
+    font-size: 19px;
+    font-weight: 400;
+    color: #E8DDF8;
     margin-bottom: 15px;
 }
 
 header p {
     max-width: 650px;
-    color: #F0F4EE;
-    font-size: 15px;
+    margin: 0 auto 25px;
+    color: #F5EFFC;
 }
 
 .header-buttons {
-    margin-top: 22px;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
 }
 
-.header-buttons a {
+.btn {
     display: inline-block;
-    padding: 11px 22px;
+    padding: 12px 24px;
     border-radius: 7px;
-    text-decoration: none;
     font-weight: bold;
-    font-size: 14px;
-    margin: 5px 8px 5px 0;
+    transition: 0.3s ease;
 }
 
-.primary-button {
+.btn-white {
     background: white;
-    color: #365D47;
+    color: var(--purple-dark);
 }
 
-.secondary-button {
-    border: 1px solid white;
+.btn-outline {
+    border: 2px solid white;
     color: white;
 }
 
-/* MAIN CONTENT */
-main {
-    padding-top: 45px;
-    padding-bottom: 45px;
+.btn:hover {
+    transform: translateY(-3px);
+    opacity: 0.9;
 }
+
+/* SECTIONS */
 
 section {
-    margin-bottom: 55px;
+    padding: 55px 0;
 }
 
-section > h2 {
-    color: #365D47;
+.section-title {
+    color: var(--purple);
     font-size: 27px;
-    margin-bottom: 12px;
+    margin-bottom: 20px;
+    text-align: center;
 }
 
-section > p {
-    color: #5C665E;
-    margin-bottom: 12px;
+.section-intro {
+    text-align: center;
+    color: var(--muted);
+    max-width: 700px;
+    margin: -8px auto 30px;
+}
+
+.white-section {
+    background: white;
+}
+
+.section-content {
+    max-width: 850px;
+    margin: auto;
+}
+
+/* ABOUT */
+
+.about-text {
+    font-size: 16px;
+    text-align: center;
 }
 
 /* SKILLS */
-.skills {
+
+.skills-list {
     display: flex;
     flex-wrap: wrap;
-    gap: 11px;
-    margin-top: 20px;
+    justify-content: center;
+    gap: 12px;
 }
 
-.skills span {
-    background: #E4EDE3;
-    color: #365D47;
-    padding: 9px 16px;
+.skill {
+    background: var(--lavender-light);
+    color: var(--purple-dark);
+    border: 1px solid var(--border);
+    padding: 10px 18px;
     border-radius: 25px;
     font-size: 14px;
     font-weight: 600;
 }
 
 /* TOOLS */
-.category {
-    margin-top: 28px;
-    margin-bottom: 13px;
-    color: #426B50;
-    font-size: 19px;
-}
 
 .tools-grid {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
-    gap: 15px;
+    gap: 20px;
 }
 
 .tool-card {
     background: white;
-    border: 1px solid #E1E9DF;
+    padding: 25px;
     border-radius: 12px;
-    padding: 20px;
+    border: 1px solid var(--border);
+    box-shadow: 0 4px 15px rgba(70, 40, 100, 0.05);
 }
 
-.tool-card h4 {
-    color: #365D47;
+.tool-card h3 {
+    color: var(--purple);
     margin-bottom: 10px;
-    font-size: 16px;
+    font-size: 18px;
+}
+
+.tool-card p {
+    color: var(--muted);
+    font-size: 15px;
 }
 
 /* WRITING SAMPLES */
-.samples-section {
-    margin-top: 10px;
-}
 
 .samples {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
     gap: 22px;
-    margin-top: 18px;
 }
 
-.card {
+.sample-card {
     background: white;
-    padding: 24px;
-    border-radius: 13px;
-    border: 1px solid #E1E9DF;
-    box-shadow: 0 4px 14px rgba(45, 75, 53, 0.05);
-    transition: transform 0.25s ease, box-shadow 0.25s ease;
-    display: flex;
-    flex-direction: column;
-    align-items: flex-start;
+    padding: 23px;
+    border-radius: 12px;
+    border: 1px solid var(--border);
+    box-shadow: 0 4px 15px rgba(70, 40, 100, 0.05);
+    transition: 0.3s ease;
 }
 
-.card:hover {
+.sample-card:hover {
     transform: translateY(-5px);
-    box-shadow: 0 9px 22px rgba(45, 75, 53, 0.11);
+    box-shadow: 0 8px 22px rgba(70, 40, 100, 0.12);
 }
 
-.card h3 {
-    color: #365D47;
+.sample-card h3 {
+    color: var(--purple);
     font-size: 18px;
-    margin-bottom: 10px;
-    line-height: 1.4;
+    margin-bottom: 15px;
+    border-bottom: 2px solid var(--lavender);
+    padding-bottom: 10px;
 }
 
-.card p {
-    color: #626D64;
-    font-size: 14px;
-    margin-bottom: 18px;
+.sample-card ul {
+    list-style: none;
 }
 
-.tag {
-    display: inline-block;
-    background: #EAF1E8;
-    color: #426B50;
-    padding: 5px 11px;
-    border-radius: 20px;
-    font-size: 12px;
-    font-weight: bold;
+.sample-card li {
     margin-bottom: 13px;
-}
-
-.card a {
-    color: #426B50;
-    text-decoration: none;
-    font-weight: bold;
     font-size: 14px;
-    margin-top: auto;
 }
 
-.card a:hover {
+.sample-card a {
+    color: var(--text);
+    font-weight: 600;
+}
+
+.sample-card a:hover {
+    color: var(--purple);
     text-decoration: underline;
-    color: #263F30;
+}
+
+.sample-label {
+    display: inline-block;
+    background: var(--lavender-light);
+    color: var(--purple-dark);
+    padding: 4px 9px;
+    border-radius: 15px;
+    font-size: 11px;
+    margin-bottom: 12px;
 }
 
 /* CONTACT */
-.contact {
-    background: #E9F0E7;
-    padding: 35px;
-    border-radius: 14px;
-    border: 1px solid #DCE7DA;
+
+.contact-section {
+    background: var(--lavender-light);
+    text-align: center;
 }
 
-.contact h2 {
-    color: #365D47;
+.contact-section p {
     margin-bottom: 12px;
 }
 
-.contact p {
-    margin-bottom: 12px;
-    color: #4E5D52;
+.contact-links {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 25px;
 }
 
-.contact a {
-    color: #365D47;
-    font-weight: bold;
-}
-
-.cv-button {
+.contact-button {
     display: inline-block;
-    background: #365D47;
-    color: white !important;
+    background: var(--purple);
+    color: white;
     padding: 12px 23px;
     border-radius: 7px;
-    text-decoration: none;
-    margin-top: 10px;
+    font-weight: bold;
+    transition: 0.3s;
 }
 
-.cv-button:hover {
-    background: #294735;
+.contact-button:hover {
+    background: var(--purple-dark);
+    transform: translateY(-3px);
 }
 
 /* FOOTER */
+
 footer {
-    background: #263F30;
+    background: #512B80;
     color: white;
     text-align: center;
-    padding: 25px;
+    padding: 22px;
     font-size: 14px;
 }
 
-/* TABLET */
-@media (max-width: 900px) {
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 800px) {
     .samples {
         grid-template-columns: repeat(2, 1fr);
     }
 }
 
-/* MOBILE */
-@media (max-width: 650px) {
+@media (max-width: 600px) {
     header {
-        padding: 45px 6%;
-    }
-
-    .header-content {
-        flex-direction: column;
-        text-align: center;
-        gap: 22px;
-    }
-
-    .profile-photo {
-        width: 150px;
-        height: 150px;
+        padding: 45px 18px;
     }
 
     header h1 {
-        font-size: 32px;
+        font-size: 30px;
     }
 
     header h2 {
-        font-size: 18px;
+        font-size: 16px;
     }
 
-    .header-buttons a {
-        margin: 6px 3px;
-    }
-
-    main {
-        padding-top: 35px;
+    .profile-image {
+        width: 130px;
+        height: 130px;
     }
 
     section {
-        margin-bottom: 40px;
+        padding: 42px 0;
     }
 
-    section > h2 {
-        font-size: 24px;
-    }
-
-    .samples,
-    .tools-grid {
+    .tools-grid,
+    .samples {
         grid-template-columns: 1fr;
+    }
+
+    .section-title {
+        font-size: 24px;
     }
 
     .container {
         width: 92%;
-    }
-
-    .contact {
-        padding: 25px 20px;
     }
 }
 </style>
@@ -340,222 +349,270 @@ footer {
 
 <body>
 
+<!-- HEADER -->
+
 <header>
-    <div class="header-content">
+    <div class="container">
 
-        <img src="cynthia.jpg" alt="Cynthia Kaseke" class="profile-photo">
+        <img src="cynthia.jpg"
+             alt="Cynthia Kaseke"
+             class="profile-image">
 
-        <div>
-            <h1>Cynthia Kaseke</h1>
-            <h2>Content Writer | SEO Content Specialist</h2>
+        <h1>Cynthia Kaseke</h1>
 
-            <p>
-                Hi, I'm Cynthia Kaseke, a content writer with over
-                4 years of experience creating engaging and informative
-                content. I write blog posts, website content, landing
-                pages and social media content across technology,
-                travel, business, gambling and home services.
-                My goal is to help businesses communicate clearly,
-                connect with their audiences and grow their online
-                presence through quality content.
-            </p>
+        <h2>Content Writer | SEO Content Specialist</h2>
 
-            <div class="header-buttons">
-                <a href="#samples" class="primary-button">View My Work</a>
-                <a href="#contact" class="secondary-button">Contact Me</a>
-            </div>
+        <p>
+            Hi, I'm Cynthia Kaseke, a content writer with over 4 years
+            of experience creating engaging, informative and SEO-friendly
+            content. I write blog posts, website content, landing pages
+            and social media content across different industries.
+        </p>
+
+        <div class="header-buttons">
+            <a href="#samples" class="btn btn-white">View My Work</a>
+            <a href="#contact" class="btn btn-outline">Contact Me</a>
         </div>
 
     </div>
 </header>
 
-<main class="container">
+<!-- ABOUT ME -->
 
-<section>
-    <h2>About Me</h2>
-    <p>
-        I am a content writer with over 4 years of experience
-        creating digital content for different audiences and industries.
-        I enjoy researching topics, understanding audience needs
-        and turning ideas into clear, engaging content.
-    </p>
-    <p>
-        My work focuses on creating useful content that informs
-        readers, supports business goals and improves online visibility.
-    </p>
-</section>
+<section class="white-section" id="about">
+    <div class="container section-content">
 
-<section>
-    <h2>My Writing Skills</h2>
-    <div class="skills">
-        <span>Blog Writing</span>
-        <span>SEO Content Writing</span>
-        <span>Website Content</span>
-        <span>Landing Pages</span>
-        <span>Content Research</span>
-        <span>Social Media Content</span>
-        <span>Editing & Proofreading</span>
-        <span>Keyword Research</span>
-        <span>Industry Research</span>
-        <span>Gambling Content</span>
+        <h2 class="section-title">About Me</h2>
+
+        <p class="about-text">
+            I am a content writer with over four years of experience
+            creating content that informs readers, supports business
+            goals and improves online visibility. My experience includes
+            writing blog articles, website pages, landing pages,
+            product-related content and social media posts.
+
+            <br><br>
+
+            I have worked across technology, travel, business, gambling
+            and home services. I enjoy researching different topics,
+            understanding audiences and turning ideas into clear,
+            useful content.
+        </p>
+
     </div>
 </section>
 
-<section>
-    <h2>Tools & Platforms</h2>
-    <p>
-        Tools I use for SEO research, content creation,
-        optimisation and productivity.
-    </p>
+<!-- SKILLS -->
 
-    <div class="tools-grid">
+<section id="skills">
+    <div class="container">
 
-        <div class="tool-card">
-            <h4>SEO & Content Research</h4>
-            <div class="skills">
-                <span>SEMrush</span>
-                <span>Google Search Console</span>
-                <span>Frase</span>
+        <h2 class="section-title">My Skills</h2>
+
+        <p class="section-intro">
+            The skills I use to create useful and effective content.
+        </p>
+
+        <div class="skills-list">
+            <span class="skill">SEO Content Writing</span>
+            <span class="skill">Blog Writing</span>
+            <span class="skill">Website Content</span>
+            <span class="skill">Landing Page Writing</span>
+            <span class="skill">Keyword Research</span>
+            <span class="skill">Content Research</span>
+            <span class="skill">On-Page SEO</span>
+            <span class="skill">Content Editing</span>
+            <span class="skill">Social Media Content</span>
+            <span class="skill">Content Optimisation</span>
+        </div>
+
+    </div>
+</section>
+
+<!-- TOOLS -->
+
+<section class="white-section" id="tools">
+    <div class="container">
+
+        <h2 class="section-title">Tools & Platforms</h2>
+
+        <p class="section-intro">
+            Tools I use for content research, writing, SEO and productivity.
+        </p>
+
+        <div class="tools-grid">
+
+            <div class="tool-card">
+                <h3>SEO & Content Research</h3>
+                <p>SEMrush, Google Search Console and Frase</p>
             </div>
-        </div>
 
-        <div class="tool-card">
-            <h4>Content Management</h4>
-            <div class="skills">
-                <span>WordPress</span>
+            <div class="tool-card">
+                <h3>Content Management</h3>
+                <p>WordPress</p>
             </div>
-        </div>
 
-        <div class="tool-card">
-            <h4>AI Writing & Research Tools</h4>
-            <div class="skills">
-                <span>Claude</span>
-                <span>ChatGPT</span>
-                <span>Perplexity</span>
+            <div class="tool-card">
+                <h3>AI Writing & Research Tools</h3>
+                <p>Claude, ChatGPT and Perplexity</p>
             </div>
-        </div>
 
-        <div class="tool-card">
-            <h4>Productivity</h4>
-            <div class="skills">
-                <span>Google Docs</span>
-                <span>Google Sheets</span>
-                <span>Google Drive</span>
-                <span>Google Workspace</span>
+            <div class="tool-card">
+                <h3>Productivity</h3>
+                <p>Google Docs, Google Sheets, Google Drive and Google Workspace</p>
             </div>
+
         </div>
 
     </div>
 </section>
 
-<section id="samples" class="samples-section">
+<!-- WRITING SAMPLES -->
 
-    <h2>Selected Writing Samples</h2>
-    <p>Explore some of my published work across different industries.</p>
+<section id="samples">
+    <div class="container">
 
-    <h3 class="category">Travel & Tourism</h3>
+        <h2 class="section-title">My Writing Samples</h2>
 
-    <div class="samples">
+        <p class="section-intro">
+            Explore selected articles and website content across
+            different industries.
+        </p>
 
-        <div class="card">
-            <span class="tag">Travel Content</span>
-            <h3>Sunset Cruise Kariba Prices</h3>
-            <p>Travel content focused on Kariba sunset cruise experiences and pricing.</p>
-            <a href="https://www.mazvitatravelandtours.co.zw/sunset-cruise-kariba-prices/" target="_blank" rel="noopener noreferrer">Read Article →</a>
-        </div>
+        <div class="samples">
 
-        <div class="card">
-            <span class="tag">Travel Content</span>
-            <h3>Kariba Boat Hire</h3>
-            <p>Informative content about boat hire services in Kariba.</p>
-            <a href="https://www.mazvitatravelandtours.co.zw/kariba-boat-hire/" target="_blank" rel="noopener noreferrer">Read Article →</a>
-        </div>
+            <!-- TRAVEL -->
 
-        <div class="card">
-            <span class="tag">Travel Content</span>
-            <h3>Kariba Safari and Boat Cruise</h3>
-            <p>Travel article highlighting safari and boat cruise experiences.</p>
-            <a href="https://www.mazvitatravelandtours.co.zw/kariba-safari-and-boat-cruise/" target="_blank" rel="noopener noreferrer">Read Article →</a>
+            <div class="sample-card">
+                <span class="sample-label">Travel & Tourism</span>
+                <h3>Travel Writing</h3>
+
+                <ul>
+                    <li>
+                        <a href="https://www.mazvitatravelandtours.co.zw/sunset-cruise-kariba-prices/"
+                           target="_blank" rel="noopener noreferrer">
+                           Sunset Cruise Kariba Prices
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="https://www.mazvitatravelandtours.co.zw/kariba-boat-hire/"
+                           target="_blank" rel="noopener noreferrer">
+                           Kariba Boat Hire
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="https://www.mazvitatravelandtours.co.zw/kariba-safari-and-boat-cruise/"
+                           target="_blank" rel="noopener noreferrer">
+                           Kariba Safari and Boat Cruise
+                        </a>
+                    </li>
+                </ul>
+            </div>
+
+            <!-- SEO AND TECHNOLOGY -->
+
+            <div class="sample-card">
+                <span class="sample-label">SEO & Technology</span>
+                <h3>SEO Content</h3>
+
+                <ul>
+                    <li>
+                        <a href="https://www.virtualdigital.online/blog/search-engine-optimization-seo-explained/"
+                           target="_blank" rel="noopener noreferrer">
+                           Search Engine Optimization Explained
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="https://phoenixnova.ai/blog/guest-blogging/"
+                           target="_blank" rel="noopener noreferrer">
+                           Guest Blogging
+                        </a>
+                    </li>
+                </ul>
+            </div>
+
+            <!-- HOME SERVICES -->
+
+            <div class="sample-card">
+                <span class="sample-label">Home Services & HVAC</span>
+                <h3>Home Services Content</h3>
+
+                <ul>
+                    <li>
+                        <a href="https://acecooling.co.za/ac-servicing-in-south-africa/"
+                           target="_blank" rel="noopener noreferrer">
+                           AC Servicing in South Africa
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="https://acecooling.co.za/best-air-con-brands-in-south-africa/"
+                           target="_blank" rel="noopener noreferrer">
+                           Best Air Con Brands in South Africa
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="https://acecooling.co.za/step-by-step-guide-to-ac-installation/"
+                           target="_blank" rel="noopener noreferrer">
+                           Step-by-Step Guide to AC Installation
+                        </a>
+                    </li>
+                </ul>
+            </div>
+
         </div>
 
     </div>
-
-    <h3 class="category">SEO & Technology</h3>
-
-    <div class="samples">
-
-        <div class="card">
-            <span class="tag">SEO Content</span>
-            <h3>SEO Explained</h3>
-            <p>An introductory article explaining search engine optimisation.</p>
-            <a href="https://www.virtualdigital.online/blog/search-engine-optimization-seo-explained/" target="_blank" rel="noopener noreferrer">Read Article →</a>
-        </div>
-
-        <div class="card">
-            <span class="tag">Digital Marketing</span>
-            <h3>Guest Blogging</h3>
-            <p>Content exploring guest blogging and its role in digital marketing.</p>
-            <a href="https://phoenixnova.ai/blog/guest-blogging/" target="_blank" rel="noopener noreferrer">Read Article →</a>
-        </div>
-
-    </div>
-
-    <h3 class="category">Home Services & HVAC</h3>
-
-    <div class="samples">
-
-        <div class="card">
-            <span class="tag">Home Services</span>
-            <h3>AC Servicing in South Africa</h3>
-            <p>Informative content about air conditioning servicing.</p>
-            <a href="https://acecooling.co.za/ac-servicing-in-south-africa/" target="_blank" rel="noopener noreferrer">Read Article →</a>
-        </div>
-
-        <div class="card">
-            <span class="tag">Home Services</span>
-            <h3>Best Air Con Brands</h3>
-            <p>A guide exploring air conditioning brands in South Africa.</p>
-            <a href="https://acecooling.co.za/best-air-con-brands-in-south-africa/" target="_blank" rel="noopener noreferrer">Read Article →</a>
-        </div>
-
-        <div class="card">
-            <span class="tag">Home Services</span>
-            <h3>AC Installation Guide</h3>
-            <p>A step-by-step guide to air conditioning installation.</p>
-            <a href="https://acecooling.co.za/step-by-step-guide-to-ac-installation/" target="_blank" rel="noopener noreferrer">Read Article →</a>
-        </div>
-
-    </div>
-
 </section>
 
-<section class="contact" id="contact">
+<!-- CONTACT -->
 
-    <h2>Let's Work Together</h2>
-    <p>
-        Looking for a content writer for your next project?
-        I'd love to hear from you.
-    </p>
+<section class="contact-section" id="contact">
+    <div class="container">
 
-    <p>Email:
-        <a href="mailto:seocontentwriting59@gmail.com">seocontentwriting59@gmail.com</a>
-    </p>
+        <h2 class="section-title">Let's Work Together</h2>
 
-    <p>LinkedIn:
-        <a href="https://www.linkedin.com/in/cynthia-kaseke-b749b9166/" target="_blank" rel="noopener noreferrer">Connect with me</a>
-    </p>
+        <p>
+            Looking for a content writer for your next project?
+        </p>
 
-    <h3 style="margin-top:25px; color:#365D47;">My CV</h3>
-    <p>You can download my CV to learn more about my experience and skills.</p>
+        <p>
+            I'd love to hear from you. Get in touch to discuss
+            how I can support your content needs.
+        </p>
 
-    <a href="cynthia-cv.pdf" class="cv-button" download>Download My CV</a>
+        <div class="contact-links">
 
+            <a href="mailto:seocontentwriting59@gmail.com"
+               class="contact-button">
+               Email Me
+            </a>
+
+            <a href="https://www.linkedin.com/in/cynthia-kaseke-b749b9166/"
+               target="_blank" rel="noopener noreferrer"
+               class="contact-button">
+               LinkedIn Profile
+            </a>
+
+            <a href="cynthia-cv.pdf"
+               target="_blank"
+               class="contact-button">
+               Download My CV
+            </a>
+
+        </div>
+
+    </div>
 </section>
 
-</main>
+<!-- FOOTER -->
 
 <footer>
-    <p>© 2026 Cynthia Kaseke | Content Writing Portfolio</p>
+    <p>&copy; 2026 Cynthia Kaseke. All rights reserved.</p>
 </footer>
 
 </body>
