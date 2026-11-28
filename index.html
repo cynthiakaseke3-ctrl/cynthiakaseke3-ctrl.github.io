@@ -147,15 +147,7 @@ header p {
     background: var(--dark-purple);
 }
 
-.btn-light {
-    background: white;
-    color: var(--dark-purple);
-    border: 1px solid var(--border);
-}
-
-.skills-list,
-.tools-list,
-.skills {
+.skills-list {
     display: flex;
     flex-wrap: wrap;
     justify-content: center;
@@ -174,12 +166,7 @@ header p {
 
 .tools-grid,
 .samples-grid,
-.projects-grid,
-.card-grid,
-.social-grid,
-.post-grid,
-.overview-grid,
-.two-column {
+.projects-grid {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
     gap: 22px;
@@ -187,13 +174,7 @@ header p {
 
 .tool-card,
 .sample-card,
-.project-card,
-.info-card,
-.article-card,
-.social-card,
-.work-card,
-.post-card,
-.result-card {
+.project-card {
     background: white;
     border: 1px solid var(--border);
     border-radius: 12px;
@@ -202,41 +183,23 @@ header p {
 
 .tool-card h3,
 .sample-card h3,
-.project-card h3,
-.info-card h3,
-.article-card h3,
-.social-card h3,
-.work-card h3,
-.post-card h3,
-.result-card h3 {
+.project-card h3 {
     color: var(--dark-purple);
     margin-bottom: 12px;
 }
 
 .tool-card p,
 .sample-card p,
-.project-card p,
-.info-card p,
-.article-card p,
-.social-card p,
-.work-card p,
-.post-card p,
-.result-card p {
+.project-card p {
     color: var(--muted);
 }
 
-.sample-card ul,
-.work-card ul,
-.info-card ul,
-.post-card ul {
+.sample-card ul {
     padding-left: 20px;
     color: var(--muted);
 }
 
-.sample-card li,
-.work-card li,
-.info-card li,
-.post-card li {
+.sample-card li {
     margin-bottom: 10px;
 }
 
@@ -244,8 +207,7 @@ header p {
     font-weight: 600;
 }
 
-.sample-label,
-.tag {
+.sample-label {
     display: inline-block;
     background: var(--light-lavender);
     color: var(--dark-purple);
@@ -271,25 +233,18 @@ header p {
     margin-bottom: 18px;
 }
 
-.project-type,
-.category {
+.project-type {
     color: var(--purple);
     font-weight: bold;
     font-size: 13px;
     margin-bottom: 12px;
 }
 
-.project-button,
-.work-link {
-    display: inline-block;
-    color: var(--purple);
-    font-weight: bold;
-    margin-top: 12px;
-}
-
 .project-button {
+    display: inline-block;
     background: var(--purple);
     color: white;
+    font-weight: bold;
     padding: 10px 18px;
     border-radius: 6px;
     margin-top: auto;
@@ -298,102 +253,6 @@ header p {
 .project-button:hover {
     background: var(--dark-purple);
     text-decoration: none;
-}
-
-.project-note,
-.evidence-note,
-.result-note {
-    background: var(--light-lavender);
-    border-left: 4px solid var(--purple);
-    padding: 18px;
-    margin-top: 25px;
-    color: var(--muted);
-    border-radius: 5px;
-}
-
-.result-highlight {
-    background: var(--dark-purple);
-    color: white;
-    padding: 28px;
-    border-radius: 12px;
-    margin-bottom: 22px;
-}
-
-.result-highlight h3 {
-    color: white;
-    font-size: 24px;
-    margin-bottom: 10px;
-}
-
-.result-highlight p {
-    color: #F4EFFA;
-}
-
-.article-card,
-.social-card,
-.post-card {
-    display: flex;
-    flex-direction: column;
-}
-
-.article-card a,
-.social-card a,
-.post-card a {
-    font-weight: bold;
-    margin-top: 15px;
-}
-
-.keyword {
-    display: inline-block;
-    background: var(--light-lavender);
-    color: var(--dark-purple);
-    padding: 5px 9px;
-    border-radius: 5px;
-    font-size: 12px;
-    margin-top: 12px;
-}
-
-.post-number {
-    color: var(--purple);
-    font-size: 13px;
-    font-weight: bold;
-    margin-bottom: 8px;
-}
-
-.project-section-heading {
-    color: var(--dark-purple);
-    font-size: 30px;
-    text-align: center;
-    margin-bottom: 12px;
-}
-
-.project-section-intro {
-    text-align: center;
-    color: var(--muted);
-    max-width: 780px;
-    margin: 0 auto 32px;
-}
-
-.project-hero {
-    background: linear-gradient(135deg, #F4EFFA, #E8DDF3);
-    padding: 55px 20px;
-    text-align: center;
-}
-
-.project-hero h2 {
-    color: var(--dark-purple);
-    font-size: 34px;
-    margin-bottom: 12px;
-}
-
-.project-hero p {
-    color: var(--muted);
-    max-width: 750px;
-    margin: auto;
-}
-
-.project-hero .project-type {
-    margin-bottom: 12px;
 }
 
 .contact-section {
@@ -414,10 +273,6 @@ footer {
     font-size: 14px;
 }
 
-footer a {
-    color: var(--lavender);
-}
-
 .back-to-top {
     display: inline-block;
     margin-top: 20px;
@@ -427,12 +282,7 @@ footer a {
 @media (max-width: 750px) {
     .tools-grid,
     .samples-grid,
-    .projects-grid,
-    .card-grid,
-    .social-grid,
-    .post-grid,
-    .overview-grid,
-    .two-column {
+    .projects-grid {
         grid-template-columns: 1fr;
     }
 
@@ -446,10 +296,6 @@ footer a {
 
     section {
         padding: 48px 0;
-    }
-
-    .project-hero h2 {
-        font-size: 28px;
     }
 }
 </style>
@@ -575,6 +421,7 @@ footer a {
         </p>
 
         <div class="samples-grid">
+
             <div class="sample-card">
                 <span class="sample-label">Travel & Tourism</span>
                 <h3>Travel Writing</h3>
@@ -646,11 +493,12 @@ footer a {
                     </li>
                 </ul>
             </div>
+
         </div>
     </div>
 </section>
 
-<!-- FEATURED PROJECTS: ONLY TWO PROJECTS -->
+<!-- FEATURED PROJECTS -->
 
 <section id="projects" class="projects-section">
     <div class="container">
@@ -664,8 +512,11 @@ footer a {
 
         <div class="projects-grid">
 
+            <!-- MAZVITA PROJECT CARD -->
+
             <div class="project-card">
                 <span class="sample-label">Travel & Tourism</span>
+
                 <h3>Mazvita Travel & Tours</h3>
 
                 <div class="project-type">
@@ -678,13 +529,19 @@ footer a {
                     Captions, Image Selection And Graphic Design.
                 </p>
 
-                <a href="#mazvita" class="project-button">
+                <a href="mazvita-project.html"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="project-button">
                     View Mazvita Case Study →
                 </a>
             </div>
 
+            <!-- VIRTUAL DIGITAL PROJECT CARD -->
+
             <div class="project-card">
                 <span class="sample-label">Digital Marketing</span>
+
                 <h3>Virtual Digital Marketing</h3>
 
                 <div class="project-type">
@@ -697,567 +554,14 @@ footer a {
                     Agency, Including Captions And Canva Graphics.
                 </p>
 
-                <a href="#virtual-digital" class="project-button">
+                <a href="virtual-digital-project.html"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="project-button">
                     View Virtual Digital Case Study →
                 </a>
             </div>
 
-        </div>
-    </div>
-</section>
-
-<!-- MAZVITA CASE STUDY -->
-
-<section id="mazvita" class="soft-section">
-    <div class="project-hero">
-        <div class="container">
-            <span class="tag">CONTENT WRITING CASE STUDY</span>
-
-            <h2>Mazvita Travel & Tours</h2>
-
-            <p class="project-type">
-                SEO Content Writing | Social Media Content | Graphic Design
-            </p>
-
-            <p>
-                A Content Marketing Project Focused On Helping Travellers
-                Discover Kariba Activities, Boat Hire Services And Travel
-                Information Through Search-Focused Website Content
-                And Engaging Social Media Posts.
-            </p>
-
-            <div class="header-buttons">
-                <a href="#mazvita-writing" class="btn btn-purple">
-                    View SEO Articles
-                </a>
-                <a href="#mazvita-social" class="btn btn-light">
-                    View Social Media Work
-                </a>
-            </div>
-        </div>
-    </div>
-
-    <div class="container" style="padding-top:55px;">
-        <h2 class="project-section-heading">Project Overview</h2>
-
-        <p class="project-section-intro">
-            Mazvita Travel & Tours Needed Informative Website Content
-            And Engaging Social Media Material To Promote Its Boat Hire
-            Services And Help Potential Travellers Find Useful
-            Information About Lake Kariba.
-        </p>
-
-        <div class="overview-grid">
-            <div class="info-card">
-                <h3>The Challenge</h3>
-                <p>
-                    The Business Needed Search-Focused Content That
-                    Could Answer Travellers' Questions, Highlight Its
-                    Services And Improve Its Visibility In Search Results.
-                </p>
-            </div>
-
-            <div class="info-card">
-                <h3>My Role</h3>
-                <p>
-                    I Worked On SEO Content Writing, Keyword Research,
-                    Content Structure, On-Page Optimisation And Editing.
-                    I Also Created Social Media Captions, Selected Images
-                    And Designed Graphics. Some Visual Assets Were
-                    Outsourced And Coordinated As Part Of The Content Work.
-                </p>
-            </div>
-        </div>
-
-        <h3 style="color:var(--dark-purple); margin:35px 0 15px;">
-            Project Deliverables
-        </h3>
-
-        <div class="skills">
-            <span class="skill">Website And Activity Pages</span>
-            <span class="skill">Informational Blog Articles</span>
-            <span class="skill">Keyword Research</span>
-            <span class="skill">SEO Content Planning</span>
-            <span class="skill">SEO Titles And Meta Descriptions</span>
-            <span class="skill">FAQ Content</span>
-            <span class="skill">Internal Linking</span>
-            <span class="skill">Social Media Captions</span>
-            <span class="skill">Image Selection</span>
-            <span class="skill">Graphic Design</span>
-        </div>
-    </div>
-</section>
-
-<!-- MAZVITA RESULTS -->
-
-<section>
-    <div class="container">
-        <h2 class="project-section-heading">SEO Content & Search Visibility</h2>
-
-        <p class="project-section-intro">
-            I Created Travel-Related Content Targeting Relevant Search
-            Terms To Help Potential Customers Find Mazvita's Boat Hire
-            Services And Activities In Kariba.
-        </p>
-
-        <div class="result-highlight">
-            <h3>Search Visibility Achievements</h3>
-            <p>
-                Three Of The Articles I Wrote In 2025 Were Reported
-                To Appear On Google's First Page For Their Relevant
-                Searches. Selected Articles Were Also Mentioned In
-                Google AI Overviews. The Sunset Cruise Article
-                Reached A Reported Fourth-Place Position In Google
-                Search Results.
-            </p>
-        </div>
-
-        <div class="card-grid">
-            <div class="result-card">
-                <h3>First-Page Google Visibility</h3>
-                <p>
-                    Three Articles I Wrote In 2025 Were Reported
-                    To Appear On Google's First Page For Their
-                    Relevant Search Terms.
-                </p>
-            </div>
-
-            <div class="result-card">
-                <h3>Google AI Overviews</h3>
-                <p>
-                    Selected Articles Were Also Mentioned In Google's
-                    AI Overviews, Giving The Content Visibility Beyond
-                    Traditional Search Listings.
-                </p>
-            </div>
-        </div>
-
-        <div class="evidence-note">
-            <strong>About The Results:</strong> The Articles Were
-            Originally Written In 2025 And Subsequently Updated In 2026.
-            Search Rankings Can Change Depending On The Search Query,
-            Location And Date.
-        </div>
-    </div>
-</section>
-
-<!-- MAZVITA WRITING SAMPLES -->
-
-<section class="soft-section" id="mazvita-writing">
-    <div class="container">
-        <h2 class="project-section-heading">Selected Website Writing Samples</h2>
-
-        <p class="project-section-intro">
-            These Examples Demonstrate My Experience Writing SEO-Focused
-            Travel Content Around Boat Hire, Cruises And Activities
-            In Lake Kariba.
-        </p>
-
-        <div class="card-grid">
-            <div class="article-card">
-                <h3>Boat Hire In Kariba</h3>
-                <p>
-                    Informational And Service-Focused Content Targeting
-                    Travellers Looking For Boat Hire Options In Kariba.
-                </p>
-                <span class="keyword">Boat Hire In Kariba</span>
-                <a href="https://mazvitatravelandtours.co.zw/kariba-boat-hire/"
-                   target="_blank" rel="noopener noreferrer">
-                    Read Article →
-                </a>
-            </div>
-
-            <div class="article-card">
-                <h3>Pontoon Boat Hire In Kariba</h3>
-                <p>
-                    Content Developed To Explain Pontoon Boat Hire
-                    Services And Help Travellers Explore Available Options.
-                </p>
-                <span class="keyword">Pontoon Boat Hire In Kariba</span>
-                <a href="https://mazvitatravelandtours.co.zw/boat-hire-services-in-kariba/"
-                   target="_blank" rel="noopener noreferrer">
-                    Read Article →
-                </a>
-            </div>
-
-            <div class="article-card">
-                <h3>Sunset Cruises In Kariba</h3>
-                <p>
-                    Search-Focused Content Providing Useful Information
-                    For Travellers Interested In Sunset Cruises On
-                    Lake Kariba.
-                </p>
-                <span class="keyword">Sunset Cruises In Kariba</span>
-                <a href="https://www.mazvitatravelandtours.co.zw/sunset-cruise-kariba-prices/"
-                   target="_blank" rel="noopener noreferrer">
-                    Read Article →
-                </a>
-            </div>
-
-            <div class="article-card">
-                <h3>Fishing Boat Hire In Kariba</h3>
-                <p>
-                    Content Covering Fishing Boat Hire For Travellers
-                    Interested In Fishing Experiences On Lake Kariba.
-                </p>
-                <span class="keyword">Fishing Boat Hire</span>
-                <a href="https://mazvitatravelandtours.co.zw/fishing-boat-hire-in-kariba/"
-                   target="_blank" rel="noopener noreferrer">
-                    Read Article →
-                </a>
-            </div>
-        </div>
-    </div>
-</section>
-
-<!-- MAZVITA SOCIAL MEDIA -->
-
-<section id="mazvita-social">
-    <div class="container">
-        <h2 class="project-section-heading">Social Media Content & Graphic Design</h2>
-
-        <p class="project-section-intro">
-            I Developed Social Media Captions And Creative Content
-            To Educate Travellers, Promote Services And Encourage Enquiries.
-            I Wrote Captions, Selected Images, Designed Graphics And
-            Coordinated Some Outsourced Visual Assets.
-        </p>
-
-        <div class="social-grid">
-            <div class="social-card">
-                <div class="category">Educational Content</div>
-                <h3>Boat Cruise Sun Safety Tips</h3>
-                <p>
-                    An Educational Post Sharing Practical Tips For
-                    Staying Protected From The Sun During Boat Cruises.
-                    The Caption Covered Sunscreen, Sunglasses, Hats,
-                    Protective Clothing And Hydration.
-                </p>
-                <p>
-                    <strong>My Contribution:</strong> Caption Writing,
-                    Content Structuring, Image Selection And Graphic Design.
-                </p>
-                <a href="https://www.facebook.com/permalink.php?story_fbid=pfbid02YN1QUZEsWsA6XUBqcK955xKJQ6F12F7zbTtJCAeCP6EoiVYCGqvDHxUSSh8c7czdl&id=61574354729956"
-                   target="_blank" rel="noopener noreferrer">
-                    View Facebook Post →
-                </a>
-            </div>
-
-            <div class="social-card">
-                <div class="category">Seasonal Promotion</div>
-                <h3>Africa Day Boat Hire Promotion</h3>
-                <p>
-                    Promotional Content For An Africa Day Campaign
-                    Highlighting Boat Hire Discounts, Lake Kariba
-                    Experiences And Activities For Couples And Groups.
-                </p>
-                <p>
-                    <strong>My Contribution:</strong> Promotional
-                    Copywriting, Campaign Messaging, Image Selection
-                    And Graphic Design.
-                </p>
-                <a href="https://www.facebook.com/share/p/1Ecj8incAP/"
-                   target="_blank" rel="noopener noreferrer">
-                    View Facebook Post →
-                </a>
-            </div>
-
-            <div class="social-card">
-                <div class="category">Destination Marketing</div>
-                <h3>What To Do In Kariba With Mazvita Boat Hire</h3>
-                <p>
-                    Content Highlighting Activities Visitors Can Enjoy
-                    In Kariba, Including Sunrise Views, Fishing,
-                    Swimming And Boat Cruises.
-                </p>
-                <p>
-                    <strong>My Contribution:</strong> Caption Writing,
-                    Destination Marketing, Image Selection And
-                    Graphic Design.
-                </p>
-                <a href="https://www.facebook.com/share/p/1CVS2Lxa95/"
-                   target="_blank" rel="noopener noreferrer">
-                    View Facebook Post →
-                </a>
-            </div>
-
-            <div class="social-card">
-                <div class="category">Educational Content</div>
-                <h3>5 Common Misconceptions About Boat Hire</h3>
-                <p>
-                    A Post Addressing Common Customer Concerns About
-                    Boat Hire, Including Cost, Experience, Group Size,
-                    Occasions And Safety.
-                </p>
-                <p>
-                    <strong>My Contribution:</strong> Content Research,
-                    Caption Writing, Objection Handling, Image Selection
-                    And Graphic Design.
-                </p>
-                <a href="https://www.facebook.com/share/p/1Ci7coLSp1/"
-                   target="_blank" rel="noopener noreferrer">
-                    View Facebook Post →
-                </a>
-            </div>
-        </div>
-    </div>
-</section>
-
-<!-- VIRTUAL DIGITAL CASE STUDY -->
-
-<section id="virtual-digital" class="soft-section">
-    <div class="project-hero">
-        <div class="container">
-            <span class="tag">DIGITAL MARKETING PROJECT</span>
-
-            <h2>Virtual Digital Marketing</h2>
-
-            <p class="project-type">
-                SEO Content Writing | LinkedIn Management | Canva Graphic Design
-            </p>
-
-            <p>
-                A Collection Of My Work Supporting Virtual Digital
-                Marketing Through SEO Blog Writing, LinkedIn Content
-                Creation, Caption Writing And Social Media Graphic Design.
-            </p>
-
-            <div class="header-buttons">
-                <a href="#virtual-blog" class="btn btn-purple">
-                    View Blog Article
-                </a>
-                <a href="#virtual-linkedin" class="btn btn-light">
-                    View LinkedIn Content
-                </a>
-            </div>
-        </div>
-    </div>
-
-    <div class="container" style="padding-top:55px;">
-        <h2 class="project-section-heading">Project Overview</h2>
-
-        <p class="project-section-intro">
-            Combining Website Content And Social Media Communication
-            To Help Explain The Company's Services And Share Useful
-            Digital Marketing Information.
-        </p>
-
-        <div class="overview-grid">
-            <div class="info-card">
-                <h3>About The Company</h3>
-                <p>
-                    Virtual Digital Marketing Provides Digital Marketing
-                    Services, Including SEO, Google Ads And Content
-                    Strategies. Its Work Focuses On Helping IT And SaaS
-                    Businesses Improve Their Online Visibility And Reach
-                    Potential Customers.
-                </p>
-                <a href="https://www.virtualdigital.online/"
-                   target="_blank" rel="noopener noreferrer"
-                   class="work-link">
-                    Visit Company Website →
-                </a>
-            </div>
-
-            <div class="info-card">
-                <h3>Project Focus</h3>
-                <ul>
-                    <li>Creating Informative SEO Blog Content.</li>
-                    <li>Managing And Creating LinkedIn Content.</li>
-                    <li>Writing Social Media Captions.</li>
-                    <li>Designing Graphics Using Canva.</li>
-                    <li>Publishing Content And Sharing Industry Insights.</li>
-                    <li>Promoting The Company's Digital Marketing Services.</li>
-                </ul>
-            </div>
-        </div>
-    </div>
-</section>
-
-<!-- VIRTUAL DIGITAL APPROACH -->
-
-<section>
-    <div class="container">
-        <h2 class="project-section-heading">My Role And Approach</h2>
-
-        <p class="project-section-intro">
-            My Work Covered Website Content And The Company's LinkedIn Content.
-        </p>
-
-        <div class="two-column">
-            <div class="info-card">
-                <h3>SEO Content Writing</h3>
-                <ul>
-                    <li>Researching And Writing Blog Articles.</li>
-                    <li>Creating Informative, Reader-Focused Content.</li>
-                    <li>Using Relevant Keywords And Search Topics.</li>
-                    <li>Organising Articles With Clear Headings.</li>
-                    <li>Adding Relevant Internal Links.</li>
-                    <li>Editing And Publishing Website Content.</li>
-                </ul>
-            </div>
-
-            <div class="info-card">
-                <h3>LinkedIn Content Management</h3>
-                <ul>
-                    <li>Managing The Company's LinkedIn Content.</li>
-                    <li>Planning And Writing LinkedIn Posts.</li>
-                    <li>Writing Captions And Promotional Messages.</li>
-                    <li>Designing Graphics Using Canva.</li>
-                    <li>Creating Educational And Thought-Leadership Posts.</li>
-                    <li>Publishing Content To Promote Services And Encourage Enquiries.</li>
-                </ul>
-            </div>
-        </div>
-    </div>
-</section>
-
-<!-- VIRTUAL DIGITAL BLOG -->
-
-<section class="soft-section" id="virtual-blog">
-    <div class="container">
-        <h2 class="project-section-heading">SEO Blog Writing</h2>
-
-        <p class="project-section-intro">
-            An Educational Article Created To Explain Search Engine
-            Optimisation And Its Importance To Businesses.
-        </p>
-
-        <div class="work-card">
-            <p class="category">PUBLISHED BLOG ARTICLE | 14 FEBRUARY 2025</p>
-
-            <h3>Search Engine Optimization (SEO) Explained</h3>
-
-            <p>
-                The Company Needed An Informative Article That Explained
-                What SEO Is, How It Works And Why It Matters To Businesses.
-                The Article Also Introduces Important Areas Of SEO And
-                Helps Readers Understand The Services The Company Offers.
-            </p>
-
-            <h3 style="margin-top:20px;">My Contribution</h3>
-
-            <ul>
-                <li>Researched And Wrote The Article.</li>
-                <li>Explained SEO And Its Benefits In Clear Language.</li>
-                <li>Covered On-Page, Off-Page And Technical SEO.</li>
-                <li>Structured The Article With Relevant Headings.</li>
-                <li>Included Relevant Internal Links.</li>
-                <li>Edited And Published The Article On The Website.</li>
-            </ul>
-
-            <a href="https://www.virtualdigital.online/blog/search-engine-optimization-seo-explained/"
-               target="_blank" rel="noopener noreferrer"
-               class="work-link">
-                Read The Published Article →
-            </a>
-        </div>
-    </div>
-</section>
-
-<!-- VIRTUAL DIGITAL LINKEDIN -->
-
-<section id="virtual-linkedin">
-    <div class="container">
-        <h2 class="project-section-heading">LinkedIn Content & Graphic Design</h2>
-
-        <p class="project-section-intro">
-            A Selection Of LinkedIn Posts I Created For Virtual Digital
-            Marketing. The Topics Include Technical SEO, Local SEO,
-            SEO Audits And Generative Engine Optimisation.
-        </p>
-
-        <div class="post-grid">
-            <div class="post-card">
-                <span class="post-number">LINKEDIN SAMPLE 01</span>
-                <h3>Technical SEO And Bot Governance</h3>
-                <p>
-                    This Post Explores How Technical SEO Is Changing,
-                    With A Focus On AI Crawlers, Robots.txt, Crawl
-                    Management And Making Website Content Accessible
-                    To Search Systems.
-                </p>
-                <ul>
-                    <li>Technical SEO Thought Leadership.</li>
-                    <li>AI Crawler And Bot Governance Topics.</li>
-                    <li>Technical SEO Audit Promotion.</li>
-                </ul>
-                <a href="https://www.linkedin.com/feed/update/urn:li:activity:7456960935379914752"
-                   target="_blank" rel="noopener noreferrer"
-                   class="work-link">
-                    View Original LinkedIn Post →
-                </a>
-            </div>
-
-            <div class="post-card">
-                <span class="post-number">LINKEDIN SAMPLE 02</span>
-                <h3>Local SEO And Business Visibility</h3>
-                <p>
-                    An Educational Post Explaining How Local SEO Helps
-                    Businesses Appear In Google Search And Google Maps,
-                    Connect With Nearby Customers And Improve Local
-                    Online Visibility.
-                </p>
-                <ul>
-                    <li>Local SEO Education.</li>
-                    <li>Business Visibility Messaging.</li>
-                    <li>Service Awareness And Engagement.</li>
-                </ul>
-                <a href="https://www.linkedin.com/feed/update/urn:li:activity:7437123872006713344"
-                   target="_blank" rel="noopener noreferrer"
-                   class="work-link">
-                    View Original LinkedIn Post →
-                </a>
-            </div>
-
-            <div class="post-card">
-                <span class="post-number">LINKEDIN SAMPLE 03</span>
-                <h3>SEO Audit For Canadian IT Businesses</h3>
-                <p>
-                    A Promotional Post Targeting Small And Medium-Sized
-                    IT Businesses In Canada. The Message Encourages
-                    Businesses To Understand What May Be Holding Their
-                    Websites Back Through An SEO Audit.
-                </p>
-                <ul>
-                    <li>Promotional Copywriting.</li>
-                    <li>Audience-Focused Messaging.</li>
-                    <li>SEO Audit Lead Generation Content.</li>
-                </ul>
-                <a href="https://www.linkedin.com/feed/update/urn:li:activity:7429509974596296704"
-                   target="_blank" rel="noopener noreferrer"
-                   class="work-link">
-                    View Original LinkedIn Post →
-                </a>
-            </div>
-
-            <div class="post-card">
-                <span class="post-number">LINKEDIN SAMPLE 04</span>
-                <h3>Generative Engine Optimization (GEO)</h3>
-                <p>
-                    An Educational And Promotional Post Introducing
-                    GEO And Explaining Why Businesses Should Consider
-                    Their Visibility Across AI-Powered Search Platforms
-                    Such As ChatGPT, Perplexity And Claude.
-                </p>
-                <ul>
-                    <li>GEO And AI Search Content.</li>
-                    <li>Emerging Digital Marketing Topics.</li>
-                    <li>Service Awareness And Promotion.</li>
-                </ul>
-                <a href="https://www.linkedin.com/feed/update/urn:li:activity:7502640545559633920"
-                   target="_blank" rel="noopener noreferrer"
-                   class="work-link">
-                    View Original LinkedIn Post →
-                </a>
-            </div>
-        </div>
-
-        <div class="result-note">
-            <strong>My Contribution Across These Posts:</strong>
-            I Developed The Post Content, Wrote The Captions And Created
-            Social Media Graphics Using Canva. My Work Focused On Presenting
-            Digital Marketing Topics In A Clear And Professional Way.
         </div>
     </div>
 </section>
@@ -1268,9 +572,7 @@ footer a {
     <div class="container">
         <h2 class="section-heading">Let's Work Together</h2>
 
-        <p>
-            Looking For A Content Writer For Your Next Project?
-        </p>
+        <p>Looking For A Content Writer For Your Next Project?</p>
 
         <p>
             I'd Love To Hear From You. Get In Touch To Discuss
@@ -1284,7 +586,8 @@ footer a {
             </a>
 
             <a href="https://www.linkedin.com/in/cynthia-kaseke-b749b9166/"
-               target="_blank" rel="noopener noreferrer"
+               target="_blank"
+               rel="noopener noreferrer"
                class="btn btn-purple">
                 LinkedIn Profile
             </a>
@@ -1293,6 +596,8 @@ footer a {
         <a href="#home" class="back-to-top">Back To Top ↑</a>
     </div>
 </section>
+
+<!-- FOOTER -->
 
 <footer>
     <p>© 2026 Cynthia Kaseke. All Rights Reserved.</p>
