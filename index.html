@@ -188,10 +188,9 @@ section {
     box-shadow: 0 5px 16px rgba(41,16,68,0.06);
 }
 
-/* TOOLS AND SAMPLES */
+/* TOOLS */
 
-.tools-grid,
-.samples-grid {
+.tools-grid {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
     gap: 22px;
@@ -211,37 +210,11 @@ section {
     margin-bottom: 12px;
 }
 
-.card p,
-.card li {
+.card p {
     color: var(--muted);
 }
 
-.card ul {
-    padding-left: 20px;
-}
-
-.card li {
-    margin-bottom: 10px;
-}
-
-.sample-label {
-    display: inline-block;
-    background: #E9DDF6;
-    color: var(--dark);
-    padding: 6px 12px;
-    border-radius: 5px;
-    font-size: 12px;
-    font-weight: bold;
-    margin-bottom: 14px;
-    text-transform: uppercase;
-    letter-spacing: 0.5px;
-}
-
-.card a {
-    font-weight: bold;
-}
-
-/* FEATURED PROJECTS */
+/* PROJECTS */
 
 .projects-section {
     background: var(--dark);
@@ -259,6 +232,7 @@ section {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
     gap: 24px;
+    align-items: stretch;
 }
 
 .project-card {
@@ -269,7 +243,6 @@ section {
     display: flex;
     flex-direction: column;
     align-items: flex-start;
-    min-height: 300px;
 }
 
 .project-card h3 {
@@ -287,22 +260,47 @@ section {
 
 .project-card p {
     color: var(--muted);
-    margin-bottom: 25px;
+    margin-bottom: 18px;
 }
 
-.project-button {
+.sample-label {
     display: inline-block;
-    background: var(--purple);
-    color: white;
-    padding: 12px 19px;
-    border-radius: 6px;
+    background: #E9DDF6;
+    color: var(--dark);
+    padding: 6px 12px;
+    border-radius: 5px;
+    font-size: 12px;
     font-weight: bold;
-    margin-top: auto;
+    margin-bottom: 14px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
 }
 
-.project-button:hover {
-    background: var(--dark);
-    text-decoration: none;
+.project-card h4 {
+    color: var(--dark);
+    font-size: 16px;
+    margin: 12px 0 8px;
+}
+
+.project-card ul {
+    padding-left: 20px;
+    margin-bottom: 15px;
+}
+
+.project-card li {
+    color: var(--muted);
+    margin-bottom: 9px;
+}
+
+.project-card li a {
+    font-weight: bold;
+}
+
+.project-card .project-note {
+    font-size: 14px;
+    color: var(--muted);
+    margin-top: auto;
+    padding-top: 12px;
 }
 
 /* CONTACT */
@@ -357,7 +355,6 @@ footer {
 
 @media (max-width: 750px) {
     .tools-grid,
-    .samples-grid,
     .projects-grid {
         grid-template-columns: 1fr;
     }
@@ -504,22 +501,45 @@ footer {
     </div>
 </section>
 
-<!-- WRITING SAMPLES -->
+<!-- PROJECTS -->
 
-<section class="light-section" id="samples">
+<section id="projects" class="projects-section">
     <div class="container">
-        <h2 class="section-heading">My Writing Samples</h2>
+        <h2 class="section-heading">Projects I've Worked On</h2>
 
         <p class="section-intro">
-            Selected articles and website content across different industries.
-            Open any sample to read the published work.
+            A selection of projects where I have contributed through
+            content writing, SEO and digital marketing.
         </p>
 
-        <div class="samples-grid">
+        <div class="projects-grid">
 
-            <div class="card">
+            <!-- MAZVITA -->
+
+            <div class="project-card">
                 <span class="sample-label">Travel & Tourism</span>
-                <h3>Travel Writing</h3>
+
+                <h3>Mazvita Travel & Tours</h3>
+
+                <div class="project-type">
+                    SEO Content Writing | Social Media Content | Graphic Design
+                </div>
+
+                <p>
+                    I created travel content to help visitors find useful
+                    information about Lake Kariba and the boat hire services
+                    offered by Mazvita Travel & Tours.
+                </p>
+
+                <h4>My Contributions</h4>
+                <ul>
+                    <li>Researched travel topics and relevant keywords.</li>
+                    <li>Wrote and optimised SEO blog articles.</li>
+                    <li>Created social media captions and content.</li>
+                    <li>Selected images and designed graphics.</li>
+                </ul>
+
+                <h4>Published Articles</h4>
                 <ul>
                     <li>
                         <a href="https://www.mazvitatravelandtours.co.zw/sunset-cruise-kariba-prices/" target="_blank" rel="noopener noreferrer">
@@ -537,28 +557,97 @@ footer {
                         </a>
                     </li>
                 </ul>
+
+                <p class="project-note">
+                    The articles were written in 2025 and updated in 2026.
+                </p>
             </div>
 
-            <div class="card">
-                <span class="sample-label">SEO & Technology</span>
-                <h3>SEO Content</h3>
+            <!-- VIRTUAL DIGITAL -->
+
+            <div class="project-card">
+                <span class="sample-label">Digital Marketing</span>
+
+                <h3>Virtual Digital Marketing</h3>
+
+                <div class="project-type">
+                    SEO Blog Writing | LinkedIn Content | Canva Graphics
+                </div>
+
+                <p>
+                    I create blog content and LinkedIn posts for a digital
+                    marketing agency that works with IT and SaaS businesses.
+                </p>
+
+                <h4>My Contributions</h4>
+                <ul>
+                    <li>Research and write SEO-focused blog articles.</li>
+                    <li>Upload and publish website articles.</li>
+                    <li>Create LinkedIn posts and captions.</li>
+                    <li>Design supporting graphics using Canva.</li>
+                </ul>
+
+                <h4>Published Blog Article</h4>
                 <ul>
                     <li>
                         <a href="https://www.virtualdigital.online/blog/search-engine-optimization-seo-explained/" target="_blank" rel="noopener noreferrer">
                             Search Engine Optimization Explained
                         </a>
                     </li>
+                </ul>
+
+                <h4>LinkedIn Content</h4>
+                <ul>
                     <li>
-                        <a href="https://phoenixnova.ai/blog/guest-blogging/" target="_blank" rel="noopener noreferrer">
-                            Guest Blogging
+                        <a href="https://www.linkedin.com/feed/update/urn:li:activity:7456960935379914752" target="_blank" rel="noopener noreferrer">
+                            Technical SEO and Bot Governance
+                        </a>
+                    </li>
+                    <li>
+                        <a href="https://www.linkedin.com/feed/update/urn:li:activity:7437123872006713344" target="_blank" rel="noopener noreferrer">
+                            Local SEO
+                        </a>
+                    </li>
+                    <li>
+                        <a href="https://www.linkedin.com/feed/update/urn:li:activity:7429509974596296704" target="_blank" rel="noopener noreferrer">
+                            SEO Audits for IT Businesses
+                        </a>
+                    </li>
+                    <li>
+                        <a href="https://www.linkedin.com/feed/update/urn:li:activity:7502640545559633920" target="_blank" rel="noopener noreferrer">
+                            Generative Engine Optimisation (GEO)
                         </a>
                     </li>
                 </ul>
             </div>
 
-            <div class="card">
+            <!-- ACE COOLING -->
+
+            <div class="project-card">
                 <span class="sample-label">Home Services & HVAC</span>
-                <h3>Home Services Content</h3>
+
+                <h3>Ace Cooling</h3>
+
+                <div class="project-type">
+                    SEO Blog Writing | Content Research | WordPress Publishing
+                </div>
+
+                <p>
+                    I was responsible for writing and uploading blog articles
+                    for the Ace Cooling website. The content covered air
+                    conditioning services, product information and
+                    installation guidance for customers in South Africa.
+                </p>
+
+                <h4>My Contributions</h4>
+                <ul>
+                    <li>Researched relevant HVAC and air conditioning topics.</li>
+                    <li>Wrote informative, SEO-focused blog articles.</li>
+                    <li>Used relevant keywords and clear content structure.</li>
+                    <li>Uploaded and published articles on the website.</li>
+                </ul>
+
+                <h4>Published Articles</h4>
                 <ul>
                     <li>
                         <a href="https://acecooling.co.za/ac-servicing-in-south-africa/" target="_blank" rel="noopener noreferrer">
@@ -576,69 +665,6 @@ footer {
                         </a>
                     </li>
                 </ul>
-            </div>
-
-        </div>
-    </div>
-</section>
-
-<!-- FEATURED PROJECTS -->
-
-<section id="projects" class="projects-section">
-    <div class="container">
-        <h2 class="section-heading">Featured Projects</h2>
-
-        <p class="section-intro">
-            Explore two projects that demonstrate my experience in SEO
-            content writing, website content and digital marketing.
-        </p>
-
-        <div class="projects-grid">
-
-            <div class="project-card">
-                <span class="sample-label">Travel & Tourism</span>
-
-                <h3>Mazvita Travel & Tours</h3>
-
-                <div class="project-type">
-                    SEO Content Writing | Social Media Content | Graphic Design
-                </div>
-
-                <p>
-                    A content project featuring SEO-focused travel articles,
-                    keyword research, search visibility, social media
-                    captions, image selection and graphic design.
-                </p>
-
-                <a href="mazvita-project.html"
-                   target="_blank"
-                   rel="noopener noreferrer"
-                   class="project-button">
-                    View Mazvita Case Study →
-                </a>
-            </div>
-
-            <div class="project-card">
-                <span class="sample-label">Digital Marketing</span>
-
-                <h3>Virtual Digital Marketing</h3>
-
-                <div class="project-type">
-                    SEO Blog Writing | LinkedIn Content | Canva Graphics
-                </div>
-
-                <p>
-                    A selection of SEO blog content and LinkedIn posts
-                    created for an IT and SaaS-focused digital marketing
-                    agency, including captions and Canva graphics.
-                </p>
-
-                <a href="virtual-digital-project.html"
-                   target="_blank"
-                   rel="noopener noreferrer"
-                   class="project-button">
-                    View Virtual Digital Case Study →
-                </a>
             </div>
 
         </div>
