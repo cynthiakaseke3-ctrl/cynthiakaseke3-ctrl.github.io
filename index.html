@@ -4,21 +4,20 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-<meta name="description" content="Cynthia Kaseke is a Content Writer and SEO Content Specialist with over 4 years of experience creating SEO articles, website content, social media content and digital marketing materials.">
-
+<meta name="description" content="Cynthia Kaseke is a Content Writer and SEO Content Specialist with over 4 years of experience creating SEO articles, website content and social media content.">
 <title>Cynthia Kaseke | Content Writer & SEO Content Specialist</title>
 
 <style>
 :root {
-    --purple: #6B3FA0;
-    --dark-purple: #512B80;
+    --purple: #7542B8;
+    --dark: #291044;
+    --deep: #1D0B31;
     --lavender: #D8C5F0;
-    --light-lavender: #F4EFFA;
+    --light: #F3ECFA;
     --white: #FFFFFF;
-    --text: #30303A;
-    --muted: #666273;
-    --border: #E8DDF3;
+    --text: #292331;
+    --muted: #655D70;
+    --border: #E3D7EF;
 }
 
 * {
@@ -29,14 +28,13 @@
 
 html {
     scroll-behavior: smooth;
-    scroll-padding-top: 85px;
 }
 
 body {
     font-family: Arial, Helvetica, sans-serif;
-    background: var(--white);
     color: var(--text);
     line-height: 1.7;
+    background: white;
 }
 
 a {
@@ -50,234 +48,312 @@ a:hover {
 
 .container {
     width: 90%;
-    max-width: 1100px;
+    max-width: 1120px;
     margin: auto;
 }
 
 section {
-    padding: 65px 0;
+    padding: 75px 0;
 }
 
-.soft-section {
-    background: var(--light-lavender);
+.light-section {
+    background: var(--light);
 }
 
 .section-heading {
-    color: var(--dark-purple);
-    font-size: 29px;
+    color: var(--dark);
     text-align: center;
+    font-size: 36px;
+    font-weight: 800;
     margin-bottom: 15px;
 }
 
 .section-intro {
-    color: var(--muted);
-    max-width: 780px;
+    max-width: 760px;
     text-align: center;
-    margin: 0 auto 32px;
+    color: var(--muted);
+    margin: 0 auto 35px;
 }
 
-.section-content {
+/* HERO */
+
+.hero {
+    background:
+        radial-gradient(circle at 85% 15%, #7542B8 0, transparent 35%),
+        linear-gradient(135deg, #1D0B31, #32134F 60%, #512B80);
+    color: white;
+    padding: 110px 20px;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.hero-content {
     max-width: 850px;
     margin: auto;
+    position: relative;
+    z-index: 1;
 }
 
-header {
-    background: linear-gradient(135deg, #512B80, #6B3FA0);
-    color: white;
-    padding: 65px 20px;
-    text-align: center;
-}
-
-header h1 {
-    font-size: 40px;
-    margin-bottom: 7px;
-}
-
-header h2 {
-    font-size: 19px;
-    font-weight: normal;
+.hero-label {
+    display: inline-block;
+    border: 1px solid #D8C5F0;
     color: #E8DDF8;
+    padding: 7px 17px;
+    border-radius: 30px;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 25px;
+}
+
+.hero h1 {
+    font-size: clamp(42px, 7vw, 70px);
+    line-height: 1.1;
+    letter-spacing: -2px;
     margin-bottom: 15px;
 }
 
-header p {
-    max-width: 700px;
-    margin: auto;
-    color: #F5EFFC;
+.hero h2 {
+    font-size: clamp(18px, 3vw, 23px);
+    color: #DCC8F4;
+    margin-bottom: 22px;
 }
 
-.header-buttons,
-.contact-links {
+.hero p {
+    color: #F5EFFB;
+    font-size: 17px;
+    max-width: 740px;
+    margin: auto;
+}
+
+.hero-buttons {
     display: flex;
     justify-content: center;
     flex-wrap: wrap;
-    gap: 12px;
-    margin-top: 25px;
+    gap: 14px;
+    margin-top: 32px;
 }
 
-.btn {
+.button {
     display: inline-block;
-    padding: 12px 23px;
+    padding: 13px 25px;
     border-radius: 7px;
     font-weight: bold;
-    transition: 0.3s;
+    transition: 0.2s;
 }
 
-.btn:hover {
+.button:hover {
     transform: translateY(-3px);
     text-decoration: none;
 }
 
-.btn-white {
+.button-white {
     background: white;
-    color: var(--dark-purple);
+    color: var(--dark);
 }
 
-.btn-outline {
-    border: 2px solid white;
+.button-outline {
+    border: 2px solid #D8C5F0;
     color: white;
 }
 
-.btn-purple {
-    background: var(--purple);
-    color: white;
+/* ABOUT */
+
+.about-content {
+    max-width: 850px;
+    margin: auto;
+    text-align: center;
+    font-size: 17px;
+    color: var(--muted);
 }
 
-.btn-purple:hover {
-    background: var(--dark-purple);
-}
+/* EXPERTISE */
 
 .skills-list {
     display: flex;
     flex-wrap: wrap;
     justify-content: center;
-    gap: 12px;
+    gap: 13px;
 }
 
 .skill {
-    background: var(--light-lavender);
-    color: var(--dark-purple);
+    background: white;
+    color: var(--dark);
     border: 1px solid var(--border);
-    padding: 9px 16px;
-    border-radius: 25px;
+    padding: 11px 18px;
+    border-radius: 7px;
+    font-weight: bold;
     font-size: 14px;
-    font-weight: 600;
+    box-shadow: 0 5px 16px rgba(41,16,68,0.06);
 }
 
+/* TOOLS AND SAMPLES */
+
 .tools-grid,
-.samples-grid,
-.projects-grid {
+.samples-grid {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
     gap: 22px;
 }
 
-.tool-card,
-.sample-card,
-.project-card {
+.card {
     background: white;
     border: 1px solid var(--border);
-    border-radius: 12px;
-    padding: 25px;
+    border-radius: 14px;
+    padding: 28px;
+    box-shadow: 0 10px 28px rgba(41,16,68,0.06);
 }
 
-.tool-card h3,
-.sample-card h3,
-.project-card h3 {
-    color: var(--dark-purple);
+.card h3 {
+    color: var(--dark);
+    font-size: 20px;
     margin-bottom: 12px;
 }
 
-.tool-card p,
-.sample-card p,
-.project-card p {
+.card p,
+.card li {
     color: var(--muted);
 }
 
-.sample-card ul {
+.card ul {
     padding-left: 20px;
-    color: var(--muted);
 }
 
-.sample-card li {
+.card li {
     margin-bottom: 10px;
-}
-
-.sample-card a {
-    font-weight: 600;
 }
 
 .sample-label {
     display: inline-block;
-    background: var(--light-lavender);
-    color: var(--dark-purple);
-    padding: 5px 11px;
-    border-radius: 20px;
+    background: #E9DDF6;
+    color: var(--dark);
+    padding: 6px 12px;
+    border-radius: 5px;
     font-size: 12px;
     font-weight: bold;
-    margin-bottom: 12px;
+    margin-bottom: 14px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
 }
 
+.card a {
+    font-weight: bold;
+}
+
+/* FEATURED PROJECTS */
+
 .projects-section {
-    background: white;
+    background: var(--dark);
+}
+
+.projects-section .section-heading {
+    color: white;
+}
+
+.projects-section .section-intro {
+    color: #E8DDF3;
+}
+
+.projects-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 24px;
 }
 
 .project-card {
-    background: var(--light-lavender);
+    background: white;
+    border-radius: 14px;
+    border-top: 6px solid #B78AE8;
+    padding: 30px;
     display: flex;
     flex-direction: column;
     align-items: flex-start;
+    min-height: 300px;
 }
 
-.project-card p {
-    margin-bottom: 18px;
+.project-card h3 {
+    color: var(--dark);
+    font-size: 24px;
+    margin-bottom: 12px;
 }
 
 .project-type {
     color: var(--purple);
-    font-weight: bold;
     font-size: 13px;
-    margin-bottom: 12px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.project-card p {
+    color: var(--muted);
+    margin-bottom: 25px;
 }
 
 .project-button {
     display: inline-block;
     background: var(--purple);
     color: white;
-    font-weight: bold;
-    padding: 10px 18px;
+    padding: 12px 19px;
     border-radius: 6px;
+    font-weight: bold;
     margin-top: auto;
 }
 
 .project-button:hover {
-    background: var(--dark-purple);
+    background: var(--dark);
     text-decoration: none;
 }
 
+/* CONTACT */
+
 .contact-section {
-    background: var(--light-lavender);
+    background: var(--light);
     text-align: center;
 }
 
 .contact-section p {
     color: var(--muted);
-    margin-bottom: 10px;
+    margin-bottom: 12px;
+}
+
+.contact-links {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 14px;
+    margin-top: 25px;
+}
+
+.contact-button {
+    display: inline-block;
+    background: var(--purple);
+    color: white;
+    padding: 13px 24px;
+    border-radius: 7px;
+    font-weight: bold;
+}
+
+.contact-button:hover {
+    background: var(--dark);
+    text-decoration: none;
+}
+
+.back-top {
+    display: inline-block;
+    margin-top: 25px;
+    font-weight: bold;
 }
 
 footer {
-    background: var(--dark-purple);
+    background: var(--deep);
     color: white;
     text-align: center;
-    padding: 23px;
+    padding: 25px;
     font-size: 14px;
 }
 
-.back-to-top {
-    display: inline-block;
-    margin-top: 20px;
-    font-weight: bold;
-}
+/* MOBILE */
 
 @media (max-width: 750px) {
     .tools-grid,
@@ -286,16 +362,25 @@ footer {
         grid-template-columns: 1fr;
     }
 
-    header {
-        padding: 48px 18px;
+    .hero {
+        padding: 75px 18px;
     }
 
-    header h1 {
-        font-size: 31px;
+    .hero h1 {
+        letter-spacing: -1px;
+    }
+
+    .section-heading {
+        font-size: 29px;
     }
 
     section {
-        padding: 48px 0;
+        padding: 55px 0;
+    }
+
+    .card,
+    .project-card {
+        padding: 23px;
     }
 }
 </style>
@@ -305,21 +390,24 @@ footer {
 
 <!-- HOME -->
 
-<header id="home">
-    <div class="container">
+<header class="hero" id="home">
+    <div class="hero-content">
+        <span class="hero-label">CONTENT WRITING PORTFOLIO</span>
+
         <h1>Cynthia Kaseke</h1>
+
         <h2>Content Writer | SEO Content Specialist</h2>
 
         <p>
-            Hi, I'm Cynthia Kaseke, A Content Writer With Over 4 Years
-            Of Experience Creating Engaging, Informative And SEO-Friendly
-            Content. I Write Blog Posts, Website Content, Landing Pages
-            And Social Media Content Across Different Industries.
+            I create clear, engaging and SEO-focused content that helps
+            businesses reach their audiences, answer important questions
+            and improve their online visibility. My experience includes
+            blog articles, website content, landing pages and social media.
         </p>
 
-        <div class="header-buttons">
-            <a href="#projects" class="btn btn-white">View My Projects</a>
-            <a href="#contact" class="btn btn-outline">Contact Me</a>
+        <div class="hero-buttons">
+            <a href="#projects" class="button button-white">Explore My Projects</a>
+            <a href="#contact" class="button button-outline">Contact Me</a>
         </div>
     </div>
 </header>
@@ -327,44 +415,51 @@ footer {
 <!-- ABOUT ME -->
 
 <section id="about">
-    <div class="container section-content">
+    <div class="container">
         <h2 class="section-heading">About Me</h2>
 
-        <p style="text-align:center;">
-            I Am A Content Writer With Over Four Years Of Experience
-            Creating Content That Informs Readers, Supports Business
-            Goals And Improves Online Visibility.
+        <div class="about-content">
+            <p>
+                I am a Content Writer with over four years of experience
+                creating content that informs readers, supports business
+                goals and improves online visibility.
+            </p>
 
-            <br><br>
+            <br>
 
-            My Experience Includes Writing Blog Articles, Website Pages,
-            Landing Pages, Product-Related Content And Social Media Posts.
+            <p>
+                My experience includes writing blog articles, website pages,
+                landing pages, product-related content and social media posts.
+                I have worked across technology, travel, business, gambling
+                and home services.
+            </p>
 
-            <br><br>
+            <br>
 
-            I Have Worked Across Technology, Travel, Business, Gambling
-            And Home Services. I Enjoy Researching Different Topics,
-            Understanding Audiences And Turning Ideas Into Clear,
-            Useful Content.
-        </p>
+            <p>
+                I enjoy researching different topics, understanding audiences
+                and turning ideas into clear, useful content.
+            </p>
+        </div>
     </div>
 </section>
 
 <!-- CONTENT WRITING EXPERTISE -->
 
-<section class="soft-section" id="skills">
+<section class="light-section" id="expertise">
     <div class="container">
         <h2 class="section-heading">Content Writing Expertise</h2>
 
         <p class="section-intro">
-            The Skills I Use To Create Useful And Effective Content.
+            Skills and services I use to create useful, engaging and
+            search-friendly content.
         </p>
 
         <div class="skills-list">
             <span class="skill">SEO Content Writing</span>
             <span class="skill">Blog Writing</span>
             <span class="skill">Website Content</span>
-            <span class="skill">Home Page Content Writing</span>
+            <span class="skill">Landing Page Writing</span>
             <span class="skill">Keyword Research</span>
             <span class="skill">Content Research</span>
             <span class="skill">On-Page SEO</span>
@@ -382,28 +477,28 @@ footer {
         <h2 class="section-heading">Tools & Platforms</h2>
 
         <p class="section-intro">
-            Tools I Use For Content Research, Writing, SEO And Productivity.
+            Tools I use for content research, writing, SEO and productivity.
         </p>
 
         <div class="tools-grid">
-            <div class="tool-card">
+            <div class="card">
                 <h3>SEO & Content Research</h3>
-                <p>SEMrush, Google Search Console And Frase</p>
+                <p>SEMrush, Google Search Console and Frase</p>
             </div>
 
-            <div class="tool-card">
+            <div class="card">
                 <h3>Content Management</h3>
                 <p>WordPress</p>
             </div>
 
-            <div class="tool-card">
-                <h3>AI Writing & Research Tools</h3>
-                <p>Claude, ChatGPT And Perplexity</p>
+            <div class="card">
+                <h3>AI Writing & Research</h3>
+                <p>Claude, ChatGPT and Perplexity</p>
             </div>
 
-            <div class="tool-card">
+            <div class="card">
                 <h3>Productivity</h3>
-                <p>Google Docs, Google Sheets, Google Drive And Google Workspace</p>
+                <p>Google Docs, Google Sheets, Google Drive and Google Workspace</p>
             </div>
         </div>
     </div>
@@ -411,84 +506,73 @@ footer {
 
 <!-- WRITING SAMPLES -->
 
-<section class="soft-section" id="samples">
+<section class="light-section" id="samples">
     <div class="container">
         <h2 class="section-heading">My Writing Samples</h2>
 
         <p class="section-intro">
-            Explore Selected Articles And Website Content Across
-            Different Industries.
+            Selected articles and website content across different industries.
+            Open any sample to read the published work.
         </p>
 
         <div class="samples-grid">
 
-            <div class="sample-card">
+            <div class="card">
                 <span class="sample-label">Travel & Tourism</span>
                 <h3>Travel Writing</h3>
-
                 <ul>
                     <li>
-                        <a href="https://www.mazvitatravelandtours.co.zw/sunset-cruise-kariba-prices/"
-                           target="_blank" rel="noopener noreferrer">
-                           Sunset Cruise Kariba Prices
+                        <a href="https://www.mazvitatravelandtours.co.zw/sunset-cruise-kariba-prices/" target="_blank" rel="noopener noreferrer">
+                            Sunset Cruise Kariba Prices
                         </a>
                     </li>
                     <li>
-                        <a href="https://www.mazvitatravelandtours.co.zw/kariba-boat-hire/"
-                           target="_blank" rel="noopener noreferrer">
-                           Kariba Boat Hire
+                        <a href="https://www.mazvitatravelandtours.co.zw/kariba-boat-hire/" target="_blank" rel="noopener noreferrer">
+                            Kariba Boat Hire
                         </a>
                     </li>
                     <li>
-                        <a href="https://www.mazvitatravelandtours.co.zw/kariba-safari-and-boat-cruise/"
-                           target="_blank" rel="noopener noreferrer">
-                           Kariba Safari And Boat Cruise
+                        <a href="https://www.mazvitatravelandtours.co.zw/kariba-safari-and-boat-cruise/" target="_blank" rel="noopener noreferrer">
+                            Kariba Safari and Boat Cruise
                         </a>
                     </li>
                 </ul>
             </div>
 
-            <div class="sample-card">
+            <div class="card">
                 <span class="sample-label">SEO & Technology</span>
                 <h3>SEO Content</h3>
-
                 <ul>
                     <li>
-                        <a href="https://www.virtualdigital.online/blog/search-engine-optimization-seo-explained/"
-                           target="_blank" rel="noopener noreferrer">
-                           Search Engine Optimization Explained
+                        <a href="https://www.virtualdigital.online/blog/search-engine-optimization-seo-explained/" target="_blank" rel="noopener noreferrer">
+                            Search Engine Optimization Explained
                         </a>
                     </li>
                     <li>
-                        <a href="https://phoenixnova.ai/blog/guest-blogging/"
-                           target="_blank" rel="noopener noreferrer">
-                           Guest Blogging
+                        <a href="https://phoenixnova.ai/blog/guest-blogging/" target="_blank" rel="noopener noreferrer">
+                            Guest Blogging
                         </a>
                     </li>
                 </ul>
             </div>
 
-            <div class="sample-card">
+            <div class="card">
                 <span class="sample-label">Home Services & HVAC</span>
                 <h3>Home Services Content</h3>
-
                 <ul>
                     <li>
-                        <a href="https://acecooling.co.za/ac-servicing-in-south-africa/"
-                           target="_blank" rel="noopener noreferrer">
-                           AC Servicing In South Africa
+                        <a href="https://acecooling.co.za/ac-servicing-in-south-africa/" target="_blank" rel="noopener noreferrer">
+                            AC Servicing in South Africa
                         </a>
                     </li>
                     <li>
-                        <a href="https://acecooling.co.za/best-air-con-brands-in-south-africa/"
-                           target="_blank" rel="noopener noreferrer">
-                           Best Air Con Brands In South Africa
+                        <a href="https://acecooling.co.za/best-air-con-brands-in-south-africa/" target="_blank" rel="noopener noreferrer">
+                            Best Air Con Brands in South Africa
                         </a>
                     </li>
                     <li>
-                        <a href="https://acecooling.co.za/step-by-step-guide-to-ac-installation/"
-                           target="_blank" rel="noopener noreferrer">
-                           Step-By-Step Guide To AC Installation
+                        <a href="https://acecooling.co.za/step-by-step-guide-to-ac-installation/" target="_blank" rel="noopener noreferrer">
+                            Step-by-Step Guide to AC Installation
                         </a>
                     </li>
                 </ul>
@@ -505,14 +589,11 @@ footer {
         <h2 class="section-heading">Featured Projects</h2>
 
         <p class="section-intro">
-            Explore Two Featured Projects That Demonstrate My Experience
-            In SEO Content Writing, Website Content, Social Media
-            And Digital Marketing.
+            Explore two projects that demonstrate my experience in SEO
+            content writing, website content and digital marketing.
         </p>
 
         <div class="projects-grid">
-
-            <!-- MAZVITA PROJECT CARD -->
 
             <div class="project-card">
                 <span class="sample-label">Travel & Tourism</span>
@@ -524,9 +605,9 @@ footer {
                 </div>
 
                 <p>
-                    A Project Featuring SEO-Focused Travel Articles,
-                    Keyword Research, Search Visibility, Social Media
-                    Captions, Image Selection And Graphic Design.
+                    A content project featuring SEO-focused travel articles,
+                    keyword research, search visibility, social media
+                    captions, image selection and graphic design.
                 </p>
 
                 <a href="mazvita-project.html"
@@ -536,8 +617,6 @@ footer {
                     View Mazvita Case Study →
                 </a>
             </div>
-
-            <!-- VIRTUAL DIGITAL PROJECT CARD -->
 
             <div class="project-card">
                 <span class="sample-label">Digital Marketing</span>
@@ -549,9 +628,9 @@ footer {
                 </div>
 
                 <p>
-                    A Selection Of SEO Blog Content And LinkedIn Posts
-                    Created For An IT And SaaS-Focused Digital Marketing
-                    Agency, Including Captions And Canva Graphics.
+                    A selection of SEO blog content and LinkedIn posts
+                    created for an IT and SaaS-focused digital marketing
+                    agency, including captions and Canva graphics.
                 </p>
 
                 <a href="virtual-digital-project.html"
@@ -572,32 +651,28 @@ footer {
     <div class="container">
         <h2 class="section-heading">Let's Work Together</h2>
 
-        <p>Looking For A Content Writer For Your Next Project?</p>
+        <p>Looking for a content writer for your next project?</p>
 
         <p>
-            I'd Love To Hear From You. Get In Touch To Discuss
-            How I Can Support Your Content Needs.
+            Get in touch to discuss how I can support your content needs.
         </p>
 
         <div class="contact-links">
-            <a href="mailto:seocontentwriting59@gmail.com"
-               class="btn btn-purple">
+            <a href="mailto:seocontentwriting59@gmail.com" class="contact-button">
                 Email Me
             </a>
 
             <a href="https://www.linkedin.com/in/cynthia-kaseke-b749b9166/"
                target="_blank"
                rel="noopener noreferrer"
-               class="btn btn-purple">
+               class="contact-button">
                 LinkedIn Profile
             </a>
         </div>
 
-        <a href="#home" class="back-to-top">Back To Top ↑</a>
+        <a href="#home" class="back-top">Back to Top ↑</a>
     </div>
 </section>
-
-<!-- FOOTER -->
 
 <footer>
     <p>© 2026 Cynthia Kaseke. All Rights Reserved.</p>
